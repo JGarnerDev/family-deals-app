@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T19:38:51-05:00",
+ "updated_at": "2026-12-24T10:41:42-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -141,7 +141,7 @@
  },
  "offers": [
   {
-   "id": "83c68b149e",
+   "id": "f9d0aa0045",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -163,7 +163,7 @@
    "flags": []
   },
   {
-   "id": "05cab270c8",
+   "id": "81c0729cf6",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -185,7 +185,7 @@
    "flags": []
   },
   {
-   "id": "43d648a168",
+   "id": "9c8da4b768",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -207,7 +207,7 @@
    "flags": []
   },
   {
-   "id": "6f55eff94a",
+   "id": "80bc7e14a0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -229,7 +229,7 @@
    "flags": []
   },
   {
-   "id": "301a97eb5a",
+   "id": "c723cf79d0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -251,7 +251,7 @@
    "flags": []
   },
   {
-   "id": "e07bde2190",
+   "id": "0ebde93524",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -273,7 +273,7 @@
    "flags": []
   },
   {
-   "id": "0441ae3226",
+   "id": "ffdb341db0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -295,7 +295,7 @@
    "flags": []
   },
   {
-   "id": "4f81814cc7",
+   "id": "2fa7ef270a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -317,7 +317,7 @@
    "flags": []
   },
   {
-   "id": "5e205ff570",
+   "id": "1c1a6a1935",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -339,7 +339,7 @@
    "flags": []
   },
   {
-   "id": "b81aaa8bca",
+   "id": "b322c77803",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -361,7 +361,7 @@
    "flags": []
   },
   {
-   "id": "fc4bb587bd",
+   "id": "2da3571b08",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -383,7 +383,7 @@
    "flags": []
   },
   {
-   "id": "47f9949a3d",
+   "id": "d15e3fd896",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -405,7 +405,7 @@
    "flags": []
   },
   {
-   "id": "69d2f711bc",
+   "id": "0eb9202a40",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -427,29 +427,7 @@
    "flags": []
   },
   {
-   "id": "de8159d3f5",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size 4 (22-37 Lbs), 176 Count, Ultra Absorbent Disposable Infant Diaper White & Blue",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 176,
-   "count_max": 176,
-   "price": 44.94,
-   "original_price": 54.94,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 25.5,
-   "cents_max": 25.5,
-   "flags": []
-  },
-  {
-   "id": "eb3c6c45c4",
+   "id": "754fe71dfb",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -471,7 +449,7 @@
    "flags": []
   },
   {
-   "id": "e203252e82",
+   "id": "2f4bcc5a98",
    "source": "flyer",
    "store_id": "familiprix",
    "merchant": "Familiprix",
@@ -493,7 +471,7 @@
    "flags": []
   },
   {
-   "id": "412df7b4ce",
+   "id": "35e1aac90e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -515,7 +493,7 @@
    "flags": []
   },
   {
-   "id": "b25347bd97",
+   "id": "c68964b55d",
    "source": "flyer",
    "store_id": "familiprix",
    "merchant": "Familiprix",
@@ -537,29 +515,7 @@
    "flags": []
   },
   {
-   "id": "80e9684642",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 2, Small Carton, 72 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "2"
-   ],
-   "count_min": 72,
-   "count_max": 72,
-   "price": 19.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 27.6,
-   "cents_max": 27.6,
-   "flags": []
-  },
-  {
-   "id": "ab7d167ad2",
+   "id": "0729799c50",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -581,7 +537,7 @@
    "flags": []
   },
   {
-   "id": "e75acf4194",
+   "id": "9460088b5d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -603,7 +559,7 @@
    "flags": []
   },
   {
-   "id": "bcfc3cdbec",
+   "id": "dbde077971",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -625,7 +581,7 @@
    "flags": []
   },
   {
-   "id": "f786ca640b",
+   "id": "3b3a49d860",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -647,7 +603,7 @@
    "flags": []
   },
   {
-   "id": "d884a6e20f",
+   "id": "a8603a9549",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -669,7 +625,7 @@
    "flags": []
   },
   {
-   "id": "841ee8f32f",
+   "id": "fc96c0bd5c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -691,7 +647,7 @@
    "flags": []
   },
   {
-   "id": "89f1fe1578",
+   "id": "5b9fb0b20d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -713,7 +669,29 @@
    "flags": []
   },
   {
-   "id": "df563a58f9",
+   "id": "5311603dec",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Baby Dry Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Baby-Dry",
+   "sizes": [
+    "1"
+   ],
+   "count_min": 120,
+   "count_max": 120,
+   "price": 34.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 29.2,
+   "cents_max": 29.2,
+   "flags": []
+  },
+  {
+   "id": "f548c94199",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -735,7 +713,7 @@
    "flags": []
   },
   {
-   "id": "0055a27a69",
+   "id": "f41fa672c1",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -757,7 +735,7 @@
    "flags": []
   },
   {
-   "id": "2ec12cacef",
+   "id": "f40c0edb9e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -779,7 +757,7 @@
    "flags": []
   },
   {
-   "id": "9f44d20010",
+   "id": "e51509f0c7",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -801,7 +779,7 @@
    "flags": []
   },
   {
-   "id": "8141c05c66",
+   "id": "f99b3e15d3",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -823,7 +801,7 @@
    "flags": []
   },
   {
-   "id": "dd5b5f4ad2",
+   "id": "179a5a6722",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -845,7 +823,7 @@
    "flags": []
   },
   {
-   "id": "847eddfea2",
+   "id": "5fd966774b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -867,7 +845,7 @@
    "flags": []
   },
   {
-   "id": "878362a926",
+   "id": "6096ca6454",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -889,7 +867,7 @@
    "flags": []
   },
   {
-   "id": "13372a2817",
+   "id": "575032f6c3",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -911,7 +889,7 @@
    "flags": []
   },
   {
-   "id": "c06b9ab6e7",
+   "id": "17494d065c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -933,7 +911,7 @@
    "flags": []
   },
   {
-   "id": "cb93fe8907",
+   "id": "46229bc528",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -955,7 +933,7 @@
    "flags": []
   },
   {
-   "id": "654e6a5449",
+   "id": "92df18f2a1",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -977,7 +955,7 @@
    "flags": []
   },
   {
-   "id": "e21a5c3b93",
+   "id": "8a4106a1dc",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -999,7 +977,7 @@
    "flags": []
   },
   {
-   "id": "52f6c2d34c",
+   "id": "56820c4ed4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1021,7 +999,29 @@
    "flags": []
   },
   {
-   "id": "607c58218a",
+   "id": "a54301d3e0",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Baby Dry Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Baby-Dry",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 112,
+   "count_max": 112,
+   "price": 34.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 31.2,
+   "cents_max": 31.2,
+   "flags": []
+  },
+  {
+   "id": "d95d682385",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1043,29 +1043,7 @@
    "flags": []
   },
   {
-   "id": "cf043f8607",
-   "source": "flyer",
-   "store_id": "familiprix",
-   "merchant": "Familiprix",
-   "name": "Pampers Baby-Dry Ultra baby diapers Size 6 (over 35lb) - 72un",
-   "brand": "Pampers",
-   "line": "Baby-Dry",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 72,
-   "count_max": 72,
-   "price": 22.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-24",
-   "cents_min": 31.9,
-   "cents_max": 31.9,
-   "flags": []
-  },
-  {
-   "id": "edb2654a83",
+   "id": "d6d4be1b18",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1087,7 +1065,7 @@
    "flags": []
   },
   {
-   "id": "f53af81b9c",
+   "id": "918affd061",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1109,7 +1087,7 @@
    "flags": []
   },
   {
-   "id": "5250fc3c75",
+   "id": "55becbf784",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1131,7 +1109,7 @@
    "flags": []
   },
   {
-   "id": "947dc61ac3",
+   "id": "0aea84d697",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1153,7 +1131,7 @@
    "flags": []
   },
   {
-   "id": "783c3781ed",
+   "id": "f93ad45501",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1175,7 +1153,7 @@
    "flags": []
   },
   {
-   "id": "1b15d48178",
+   "id": "793d523a6e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1197,7 +1175,29 @@
    "flags": []
   },
   {
-   "id": "afbc618a1d",
+   "id": "ddbbf017fc",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 5, 132 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Ea",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 132,
+   "count_max": 132,
+   "price": 44.94,
+   "original_price": 54.94,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 34.0,
+   "cents_max": 34.0,
+   "flags": []
+  },
+  {
+   "id": "14a25011ea",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1219,7 +1219,7 @@
    "flags": []
   },
   {
-   "id": "d975f147c0",
+   "id": "5f974c742a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1241,7 +1241,7 @@
    "flags": []
   },
   {
-   "id": "454bca489b",
+   "id": "d7297f61e9",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1263,7 +1263,7 @@
    "flags": []
   },
   {
-   "id": "b71dba0348",
+   "id": "f0efda5981",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1285,7 +1285,7 @@
    "flags": []
   },
   {
-   "id": "26ed91b5f4",
+   "id": "f3ec930722",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1307,7 +1307,7 @@
    "flags": []
   },
   {
-   "id": "2d06038ca3",
+   "id": "1596797023",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1329,7 +1329,7 @@
    "flags": []
   },
   {
-   "id": "e2476d99de",
+   "id": "e8614978a4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1351,7 +1351,7 @@
    "flags": []
   },
   {
-   "id": "91e7e2cc7c",
+   "id": "f3efd4a7f7",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1373,7 +1373,7 @@
    "flags": []
   },
   {
-   "id": "32ceb83c3d",
+   "id": "9665d2991e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1395,7 +1395,7 @@
    "flags": []
   },
   {
-   "id": "a9ccc82a62",
+   "id": "356f2191e9",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1417,7 +1417,7 @@
    "flags": []
   },
   {
-   "id": "e019fb2b50",
+   "id": "ff59b9a9ed",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1439,7 +1439,7 @@
    "flags": []
   },
   {
-   "id": "f43a30aff8",
+   "id": "4808f04f02",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1461,7 +1461,7 @@
    "flags": []
   },
   {
-   "id": "0a435906b3",
+   "id": "fb854b6ba7",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1483,7 +1483,7 @@
    "flags": []
   },
   {
-   "id": "382b0077c2",
+   "id": "7db42ead50",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1505,7 +1505,29 @@
    "flags": []
   },
   {
-   "id": "f573dbf5d2",
+   "id": "68e44ed695",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "1"
+   ],
+   "count_min": 96,
+   "count_max": 96,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 37.5,
+   "cents_max": 37.5,
+   "flags": []
+  },
+  {
+   "id": "729d7de7f8",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1527,7 +1549,29 @@
    "flags": []
   },
   {
-   "id": "87129670fa",
+   "id": "0b0af34ed6",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Baby Dry Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Baby-Dry",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 92,
+   "count_max": 92,
+   "price": 34.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 38.0,
+   "cents_max": 38.0,
+   "flags": []
+  },
+  {
+   "id": "19aa79c147",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1549,7 +1593,7 @@
    "flags": []
   },
   {
-   "id": "baffa468b2",
+   "id": "af4a6823c6",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1571,7 +1615,7 @@
    "flags": []
   },
   {
-   "id": "b3bec47beb",
+   "id": "0239ca19df",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1593,7 +1637,7 @@
    "flags": []
   },
   {
-   "id": "5213c0868f",
+   "id": "a754259aea",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1615,7 +1659,7 @@
    "flags": []
   },
   {
-   "id": "48857ab7f9",
+   "id": "9bf751ee3f",
    "source": "flyer",
    "store_id": "familiprix",
    "merchant": "Familiprix",
@@ -1637,7 +1681,7 @@
    "flags": []
   },
   {
-   "id": "050ae8bd99",
+   "id": "96892742e2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1659,7 +1703,29 @@
    "flags": []
   },
   {
-   "id": "8dd62f2132",
+   "id": "35a1867f31",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Pure Baby Diapers, Size 2 (12-18 Lbs), 186, Up To 100% Leakproof, Premium Hypoallergenic Soft Diapers White",
+   "brand": "Pampers",
+   "line": "Pure",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 186,
+   "count_max": 186,
+   "price": 73.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 39.8,
+   "cents_max": 39.8,
+   "flags": []
+  },
+  {
+   "id": "05b564f83a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1681,7 +1747,7 @@
    "flags": []
   },
   {
-   "id": "f9473cc13b",
+   "id": "a2283397ec",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1703,7 +1769,7 @@
    "flags": []
   },
   {
-   "id": "6b48edc10e",
+   "id": "e1df659ffc",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1725,7 +1791,29 @@
    "flags": []
   },
   {
-   "id": "b5e1cff9b3",
+   "id": "9da8999b6c",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers Jumbo Pack | 2",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [
+    "2"
+   ],
+   "count_min": 38,
+   "count_max": 38,
+   "price": 15.29,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 40.2,
+   "cents_max": 40.2,
+   "flags": []
+  },
+  {
+   "id": "57e73f5f5c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1747,7 +1835,7 @@
    "flags": []
   },
   {
-   "id": "d32f42ffbf",
+   "id": "15b8826b2f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1769,7 +1857,7 @@
    "flags": []
   },
   {
-   "id": "da48775441",
+   "id": "ddb0449fcc",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1791,7 +1879,7 @@
    "flags": []
   },
   {
-   "id": "502278010b",
+   "id": "29d60844e1",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1813,7 +1901,7 @@
    "flags": []
   },
   {
-   "id": "75bcfc8b62",
+   "id": "c6c3c10068",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1835,7 +1923,7 @@
    "flags": []
   },
   {
-   "id": "3151c8fd01",
+   "id": "a313f4b0c5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1857,7 +1945,7 @@
    "flags": []
   },
   {
-   "id": "03cb163dec",
+   "id": "3417010027",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1879,29 +1967,29 @@
    "flags": []
   },
   {
-   "id": "564f668b13",
-   "source": "flyer",
-   "store_id": "familiprix",
-   "merchant": "Familiprix",
-   "name": "Pampers Cruisers 360° baby diapers Size 5 (over 27lb) - 56un",
-   "brand": "Pampers",
-   "line": "Cruisers",
+   "id": "0141d51ddc",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Snug & Dry Baby Diapers, Size 6 (28-44 Lbs), 66 Count Light Blue",
+   "brand": "Huggies",
+   "line": "Snug & Dry",
    "sizes": [
-    "5"
+    "6"
    ],
-   "count_min": 56,
-   "count_max": 56,
-   "price": 22.99,
-   "original_price": null,
-   "sale_story": "JUSQU'À 33% DE RABAIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-24",
-   "cents_min": 41.1,
-   "cents_max": 41.1,
+   "count_min": 66,
+   "count_max": 66,
+   "price": 26.98,
+   "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 40.9,
+   "cents_max": 40.9,
    "flags": []
   },
   {
-   "id": "524eab0511",
+   "id": "768f9eff87",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1923,7 +2011,7 @@
    "flags": []
   },
   {
-   "id": "cdcd77bd62",
+   "id": "073734f134",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1945,7 +2033,51 @@
    "flags": []
   },
   {
-   "id": "9d66772647",
+   "id": "60a3882d3b",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 6, 108 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Ea",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 108,
+   "count_max": 108,
+   "price": 44.94,
+   "original_price": 54.94,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 41.6,
+   "cents_max": 41.6,
+   "flags": []
+  },
+  {
+   "id": "9a9c1b8127",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Aleva Naturals Bamboo Baby Diapers Mega Pack | 2",
+   "brand": "Aleva",
+   "line": null,
+   "sizes": [
+    "2"
+   ],
+   "count_min": 180,
+   "count_max": 180,
+   "price": 75.5,
+   "original_price": 88.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 41.9,
+   "cents_max": 41.9,
+   "flags": []
+  },
+  {
+   "id": "8b90d84ef6",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1967,7 +2099,7 @@
    "flags": []
   },
   {
-   "id": "731adc271f",
+   "id": "c3d0989c64",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -1989,7 +2121,7 @@
    "flags": []
   },
   {
-   "id": "467f3be5bb",
+   "id": "1b7bec6774",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2011,7 +2143,51 @@
    "flags": []
   },
   {
-   "id": "008f76ad41",
+   "id": "4cf6bf1f45",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 84,
+   "count_max": 84,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 42.8,
+   "cents_max": 42.8,
+   "flags": []
+  },
+  {
+   "id": "26062993ad",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "N"
+   ],
+   "count_min": 84,
+   "count_max": 84,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 42.8,
+   "cents_max": 42.8,
+   "flags": []
+  },
+  {
+   "id": "33ab691e29",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2033,7 +2209,7 @@
    "flags": []
   },
   {
-   "id": "fcdb4778d7",
+   "id": "1b6190939d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2055,7 +2231,7 @@
    "flags": []
   },
   {
-   "id": "8891d5bab5",
+   "id": "6456a88026",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2077,7 +2253,7 @@
    "flags": []
   },
   {
-   "id": "ac9dcdfc4b",
+   "id": "6872373a48",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2099,7 +2275,29 @@
    "flags": []
   },
   {
-   "id": "eb27a7e3e0",
+   "id": "42036c9f6f",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Pure Baby Diapers, Size 3 (16-28 Lbs), 168, Up To 100% Leakproof, Premium Hypoallergenic Soft Diapers White",
+   "brand": "Pampers",
+   "line": "Pure",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 168,
+   "count_max": 168,
+   "price": 73.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 44.0,
+   "cents_max": 44.0,
+   "flags": []
+  },
+  {
+   "id": "8c4f2566c4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2121,7 +2319,7 @@
    "flags": []
   },
   {
-   "id": "60463314dd",
+   "id": "dbb2f18858",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2143,7 +2341,7 @@
    "flags": []
   },
   {
-   "id": "9c6b2402b4",
+   "id": "bc554563e1",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2165,7 +2363,29 @@
    "flags": []
   },
   {
-   "id": "18c4bb6a46",
+   "id": "10d1697744",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Baby Dry Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Baby-Dry",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 78,
+   "count_max": 78,
+   "price": 34.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 44.9,
+   "cents_max": 44.9,
+   "flags": []
+  },
+  {
+   "id": "034948530d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2187,29 +2407,29 @@
    "flags": []
   },
   {
-   "id": "2e8889004d",
-   "source": "flyer",
-   "store_id": "familiprix",
-   "merchant": "Familiprix",
-   "name": "Huggies Little Snugglers newborn diapers Size N (up to 10lb) - 31un",
+   "id": "7889bdaa42",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Snug&Dry Baby Diapers Jumbo Pack | 3",
    "brand": "Huggies",
-   "line": "Little Snugglers",
+   "line": null,
    "sizes": [
-    "N"
+    "3"
    ],
-   "count_min": 31,
-   "count_max": 31,
-   "price": 13.99,
-   "original_price": null,
-   "sale_story": "JUSQU'À 20% DE RABAIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-24",
-   "cents_min": 45.1,
-   "cents_max": 45.1,
+   "count_min": 34,
+   "count_max": 34,
+   "price": 15.29,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 45.0,
+   "cents_max": 45.0,
    "flags": []
   },
   {
-   "id": "0b6c0309dc",
+   "id": "2be9f01597",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2231,7 +2451,7 @@
    "flags": []
   },
   {
-   "id": "aa6bc22601",
+   "id": "75c5434997",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2253,7 +2473,7 @@
    "flags": []
   },
   {
-   "id": "4958361a42",
+   "id": "ad15f38b05",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2275,7 +2495,7 @@
    "flags": []
   },
   {
-   "id": "99da957a26",
+   "id": "56ad5b3648",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2297,7 +2517,29 @@
    "flags": []
   },
   {
-   "id": "cfbfe2dee5",
+   "id": "d53934fab2",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 78,
+   "count_max": 78,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 46.1,
+   "cents_max": 46.1,
+   "flags": []
+  },
+  {
+   "id": "60155ebd94",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2319,7 +2561,7 @@
    "flags": []
   },
   {
-   "id": "5d61aa59ca",
+   "id": "57de59e1bc",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2341,7 +2583,7 @@
    "flags": []
   },
   {
-   "id": "d8fd26aa83",
+   "id": "a2c6d2b855",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2363,7 +2605,29 @@
    "flags": []
   },
   {
-   "id": "e3b193ffd3",
+   "id": "a06be99796",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Aleva Naturals Bamboo Baby Diapers Mega Pack | 3",
+   "brand": "Aleva",
+   "line": null,
+   "sizes": [
+    "3"
+   ],
+   "count_min": 168,
+   "count_max": 168,
+   "price": 80.09,
+   "original_price": 88.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 47.7,
+   "cents_max": 47.7,
+   "flags": []
+  },
+  {
+   "id": "f812c8ef3e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2385,7 +2649,30 @@
    "flags": []
   },
   {
-   "id": "a95ac7543e",
+   "id": "9bf806b260",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "ATTITUDE Baby leaves Diapers Unscented 2 Size | 1-2",
+   "brand": "Attitude",
+   "line": null,
+   "sizes": [
+    "1",
+    "2"
+   ],
+   "count_min": 32,
+   "count_max": 32,
+   "price": 15.29,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 47.8,
+   "cents_max": 47.8,
+   "flags": []
+  },
+  {
+   "id": "387c464751",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2407,7 +2694,7 @@
    "flags": []
   },
   {
-   "id": "1492ed9d00",
+   "id": "e78a6b983e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2429,7 +2716,7 @@
    "flags": []
   },
   {
-   "id": "9bef3820cf",
+   "id": "798e8ce966",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2451,7 +2738,7 @@
    "flags": []
   },
   {
-   "id": "f568dbb4c9",
+   "id": "5f87410cf0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2473,7 +2760,7 @@
    "flags": []
   },
   {
-   "id": "350e588708",
+   "id": "9ef60f4eec",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2495,7 +2782,7 @@
    "flags": []
   },
   {
-   "id": "c07be63c3e",
+   "id": "8541160ff8",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2517,7 +2804,29 @@
    "flags": []
   },
   {
-   "id": "69f1dcc86a",
+   "id": "13f838bdb2",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 7, 92 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "7"
+   ],
+   "count_min": 92,
+   "count_max": 92,
+   "price": 44.94,
+   "original_price": 54.94,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 48.8,
+   "cents_max": 48.8,
+   "flags": []
+  },
+  {
+   "id": "8b78ace523",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2539,7 +2848,7 @@
    "flags": []
   },
   {
-   "id": "337ae60d3b",
+   "id": "0b5e23ce51",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2561,7 +2870,7 @@
    "flags": []
   },
   {
-   "id": "88a9f909af",
+   "id": "ffcaffdcf2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2583,7 +2892,7 @@
    "flags": []
   },
   {
-   "id": "23dc26e105",
+   "id": "a3cff73fc6",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2605,7 +2914,7 @@
    "flags": []
   },
   {
-   "id": "e8a2b36306",
+   "id": "cdca46bf05",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2627,7 +2936,7 @@
    "flags": []
   },
   {
-   "id": "3266e46a06",
+   "id": "8cf9729f23",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2649,7 +2958,7 @@
    "flags": []
   },
   {
-   "id": "8a9f8d1af5",
+   "id": "69e5c2d7e3",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2671,7 +2980,29 @@
    "flags": []
   },
   {
-   "id": "f8cbf5b062",
+   "id": "387241b9ec",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Aleva Naturals Bamboo Baby Diapers Mega Pack | 4",
+   "brand": "Aleva",
+   "line": null,
+   "sizes": [
+    "4"
+   ],
+   "count_min": 156,
+   "count_max": 156,
+   "price": 80.09,
+   "original_price": 88.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 51.3,
+   "cents_max": 51.3,
+   "flags": []
+  },
+  {
+   "id": "7ee3da3f56",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2693,7 +3024,7 @@
    "flags": []
   },
   {
-   "id": "4f93e9809c",
+   "id": "51e32c3f4a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2715,7 +3046,7 @@
    "flags": []
   },
   {
-   "id": "ef294a074a",
+   "id": "7a6e6e3cbd",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2737,7 +3068,7 @@
    "flags": []
   },
   {
-   "id": "b471bd5179",
+   "id": "920e3251b0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2759,7 +3090,7 @@
    "flags": []
   },
   {
-   "id": "7251584f09",
+   "id": "f4f9fda380",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2781,7 +3112,52 @@
    "flags": []
   },
   {
-   "id": "82bcf663dc",
+   "id": "6bae0bd9af",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Aleva Naturals Bamboo Baby Diapers | Newborn-1",
+   "brand": "Aleva",
+   "line": null,
+   "sizes": [
+    "N",
+    "1"
+   ],
+   "count_min": 32,
+   "count_max": 32,
+   "price": 16.64,
+   "original_price": 18.49,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 52.0,
+   "cents_max": 52.0,
+   "flags": []
+  },
+  {
+   "id": "5e121ab499",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers Diapers - Disney The Lion King - Size 3",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 25,
+   "count_max": 25,
+   "price": 12.99,
+   "original_price": 18.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 52.0,
+   "cents_max": 52.0,
+   "flags": []
+  },
+  {
+   "id": "d899854bce",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2803,7 +3179,7 @@
    "flags": []
   },
   {
-   "id": "61d31cd67f",
+   "id": "24e7d588be",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2825,7 +3201,7 @@
    "flags": []
   },
   {
-   "id": "5f73b4aa03",
+   "id": "ab32390447",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2847,7 +3223,7 @@
    "flags": []
   },
   {
-   "id": "cfab2c87e9",
+   "id": "d547d3ea89",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2869,7 +3245,7 @@
    "flags": []
   },
   {
-   "id": "f77759d072",
+   "id": "c5b4a9231f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2891,7 +3267,7 @@
    "flags": []
   },
   {
-   "id": "21ef36da33",
+   "id": "b5ddb21aac",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2913,7 +3289,7 @@
    "flags": []
   },
   {
-   "id": "0d623cdfc0",
+   "id": "faa49499c5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2935,7 +3311,7 @@
    "flags": []
   },
   {
-   "id": "d572493340",
+   "id": "926938afed",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2957,7 +3333,95 @@
    "flags": []
   },
   {
-   "id": "f769d094cc",
+   "id": "54052796be",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 66,
+   "count_max": 66,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 54.5,
+   "cents_max": 54.5,
+   "flags": []
+  },
+  {
+   "id": "6b7bfb5145",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "ATTITUDE Baby leaves Diapers Unscented Newborn Size | 9 lbs (4kg)",
+   "brand": "Attitude",
+   "line": null,
+   "sizes": [
+    "N"
+   ],
+   "count_min": 28,
+   "count_max": 28,
+   "price": 15.29,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 54.6,
+   "cents_max": 54.6,
+   "flags": []
+  },
+  {
+   "id": "2d26071bf6",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Baby Dry Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Baby-Dry",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 64,
+   "count_max": 64,
+   "price": 34.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 54.7,
+   "cents_max": 54.7,
+   "flags": []
+  },
+  {
+   "id": "827bbba544",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Aleva Naturals Bamboo Baby Diapers | 2",
+   "brand": "Aleva",
+   "line": null,
+   "sizes": [
+    "2"
+   ],
+   "count_min": 30,
+   "count_max": 30,
+   "price": 16.64,
+   "original_price": 18.49,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 55.5,
+   "cents_max": 55.5,
+   "flags": []
+  },
+  {
+   "id": "f28cb4c148",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -2979,7 +3443,7 @@
    "flags": []
   },
   {
-   "id": "81dac61876",
+   "id": "602a982a0f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3001,7 +3465,7 @@
    "flags": []
   },
   {
-   "id": "f66fac1a4d",
+   "id": "e33c2f7e97",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3023,7 +3487,7 @@
    "flags": []
   },
   {
-   "id": "31279f6cd0",
+   "id": "70f4923284",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3045,7 +3509,29 @@
    "flags": []
   },
   {
-   "id": "32554d4786",
+   "id": "3d65851936",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 64,
+   "count_max": 64,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 56.2,
+   "cents_max": 56.2,
+   "flags": []
+  },
+  {
+   "id": "dea08444f7",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3067,7 +3553,95 @@
    "flags": []
   },
   {
-   "id": "47884ad89b",
+   "id": "754367d785",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "ATTITUDE Baby leaves Diapers Unscented Size | 3",
+   "brand": "Attitude",
+   "line": null,
+   "sizes": [
+    "3"
+   ],
+   "count_min": 27,
+   "count_max": 27,
+   "price": 15.29,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 56.6,
+   "cents_max": 56.6,
+   "flags": []
+  },
+  {
+   "id": "72df70e4a4",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [
+    "P"
+   ],
+   "count_min": 30,
+   "count_max": 30,
+   "price": 17.09,
+   "original_price": 17.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 57.0,
+   "cents_max": 57.0,
+   "flags": []
+  },
+  {
+   "id": "b4d2d76464",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Pampers Swaddlers Overnight Baby Diapers | 3",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 66,
+   "count_max": 66,
+   "price": 37.79,
+   "original_price": 41.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 57.3,
+   "cents_max": 57.3,
+   "flags": []
+  },
+  {
+   "id": "d4a51b652b",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "New Pampers Amore, Size 4, Lbs (15-34 Lbs), 58 Count, Our Best Diaper White",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 58,
+   "count_max": 58,
+   "price": 33.98,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 58.6,
+   "cents_max": 58.6,
+   "flags": []
+  },
+  {
+   "id": "f6374702a4",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3089,7 +3663,7 @@
    "flags": []
   },
   {
-   "id": "b33475bebc",
+   "id": "6732d4e8fe",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3111,7 +3685,7 @@
    "flags": []
   },
   {
-   "id": "63f59e3fbc",
+   "id": "dcff6ea616",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3133,7 +3707,51 @@
    "flags": []
   },
   {
-   "id": "cc0fcb677f",
+   "id": "c53729929a",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Aleva Naturals Bamboo Baby Diapers | 3",
+   "brand": "Aleva",
+   "line": null,
+   "sizes": [
+    "3"
+   ],
+   "count_min": 28,
+   "count_max": 28,
+   "price": 16.64,
+   "original_price": 18.49,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 59.4,
+   "cents_max": 59.4,
+   "flags": []
+  },
+  {
+   "id": "c9e98f7430",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Huggfit 360° Baby Diapers With 360° Waistband, Size 7 (41+ Lbs), 70 Count Red",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "7"
+   ],
+   "count_min": 70,
+   "count_max": 70,
+   "price": 41.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 60.0,
+   "cents_max": 60.0,
+   "flags": []
+  },
+  {
+   "id": "63ea928766",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3155,7 +3773,7 @@
    "flags": []
   },
   {
-   "id": "c11b27a126",
+   "id": "64641f8980",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3177,7 +3795,7 @@
    "flags": []
   },
   {
-   "id": "85099ab12d",
+   "id": "e34cd63ea6",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3199,7 +3817,7 @@
    "flags": []
   },
   {
-   "id": "c7070a2ac9",
+   "id": "7cb6baf31c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3221,7 +3839,7 @@
    "flags": []
   },
   {
-   "id": "40476d4f24",
+   "id": "418117c47e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3243,7 +3861,29 @@
    "flags": []
   },
   {
-   "id": "a2832578e9",
+   "id": "7898a75d2a",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | Newborn",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [
+    "N"
+   ],
+   "count_min": 31,
+   "count_max": 31,
+   "price": 18.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 61.3,
+   "cents_max": 61.3,
+   "flags": []
+  },
+  {
+   "id": "bae54e89b7",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3265,7 +3905,7 @@
    "flags": []
   },
   {
-   "id": "56bafb4d91",
+   "id": "c06d3c76bb",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3287,7 +3927,95 @@
    "flags": []
   },
   {
-   "id": "1e7f2ecb97",
+   "id": "7cd1c65d17",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers AMORE Diapers - Size 4 - 58's",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 58,
+   "count_max": 58,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 62.1,
+   "cents_max": 62.1,
+   "flags": []
+  },
+  {
+   "id": "a739f5c668",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 58,
+   "count_max": 58,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 62.1,
+   "cents_max": 62.1,
+   "flags": []
+  },
+  {
+   "id": "052d501826",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Pampers Cruisers 360 Baby Diapers | 4",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 64,
+   "count_max": 64,
+   "price": 40.84,
+   "original_price": 42.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 63.8,
+   "cents_max": 63.8,
+   "flags": []
+  },
+  {
+   "id": "facd0b2608",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Aleva Naturals Bamboo Baby Diapers | 4",
+   "brand": "Aleva",
+   "line": null,
+   "sizes": [
+    "4"
+   ],
+   "count_min": 26,
+   "count_max": 26,
+   "price": 16.64,
+   "original_price": 18.49,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 64.0,
+   "cents_max": 64.0,
+   "flags": []
+  },
+  {
+   "id": "119f194e2d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3309,7 +4037,7 @@
    "flags": []
   },
   {
-   "id": "f86528a74f",
+   "id": "f86e145b51",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3331,7 +4059,29 @@
    "flags": []
   },
   {
-   "id": "a9201080e7",
+   "id": "588ea47c49",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 56,
+   "count_max": 56,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 64.3,
+   "cents_max": 64.3,
+   "flags": []
+  },
+  {
+   "id": "6df5453c87",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3353,7 +4103,29 @@
    "flags": []
   },
   {
-   "id": "99ea6f88da",
+   "id": "6854835c8e",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | 2",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 29,
+   "count_max": 29,
+   "price": 18.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 65.5,
+   "cents_max": 65.5,
+   "flags": []
+  },
+  {
+   "id": "04618ab5af",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3375,7 +4147,7 @@
    "flags": []
   },
   {
-   "id": "ac1d18c1ff",
+   "id": "a613012ffc",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3397,7 +4169,7 @@
    "flags": []
   },
   {
-   "id": "3cf730c61f",
+   "id": "14c6047f44",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3419,7 +4191,7 @@
    "flags": []
   },
   {
-   "id": "2af8ed066f",
+   "id": "0a1293579a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3441,7 +4213,7 @@
    "flags": []
   },
   {
-   "id": "9d67bf304d",
+   "id": "421a0be302",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3463,7 +4235,7 @@
    "flags": []
   },
   {
-   "id": "0dc4c1a155",
+   "id": "99ad17f965",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3485,7 +4257,51 @@
    "flags": []
   },
   {
-   "id": "9a818bddf4",
+   "id": "c3d9f031b9",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Pure Baby Diapers, Size 6 (35+ Lbs), 108, Up To 100% Leakproof, Premium Hypoallergenic Soft Diapers Multi",
+   "brand": "Pampers",
+   "line": "Pure",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 108,
+   "count_max": 108,
+   "price": 73.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 68.5,
+   "cents_max": 68.5,
+   "flags": []
+  },
+  {
+   "id": "f2897527fc",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Pampers Swaddlers Overnight Baby Diapers | 4",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 58,
+   "count_max": 58,
+   "price": 39.89,
+   "original_price": 41.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 68.8,
+   "cents_max": 68.8,
+   "flags": []
+  },
+  {
+   "id": "cc9808406b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3507,7 +4323,7 @@
    "flags": []
   },
   {
-   "id": "b23b9d9c82",
+   "id": "abb592d4ba",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3529,7 +4345,7 @@
    "flags": []
   },
   {
-   "id": "22babacacd",
+   "id": "d9ab8dd209",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3551,7 +4367,7 @@
    "flags": []
   },
   {
-   "id": "3531822284",
+   "id": "b59280f340",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3573,7 +4389,51 @@
    "flags": []
   },
   {
-   "id": "d15388dd36",
+   "id": "837257ccd6",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | 3",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 26,
+   "count_max": 26,
+   "price": 18.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 73.0,
+   "cents_max": 73.0,
+   "flags": []
+  },
+  {
+   "id": "33ee3ab6c9",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Pampers Swaddlers Preemie Baby Diapers",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "P"
+   ],
+   "count_min": 27,
+   "count_max": 27,
+   "price": 19.79,
+   "original_price": 21.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 73.3,
+   "cents_max": 73.3,
+   "flags": []
+  },
+  {
+   "id": "1407cb4cd0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3595,7 +4455,73 @@
    "flags": []
   },
   {
-   "id": "8338caf970",
+   "id": "f129b0bd5f",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 48,
+   "count_max": 48,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 75.0,
+   "cents_max": 75.0,
+   "flags": []
+  },
+  {
+   "id": "c7bfba72ed",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "ATTITUDE Baby leaves Diapers Unscented Size | 5",
+   "brand": "Attitude",
+   "line": null,
+   "sizes": [
+    "5"
+   ],
+   "count_min": 20,
+   "count_max": 20,
+   "price": 15.29,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 76.4,
+   "cents_max": 76.4,
+   "flags": []
+  },
+  {
+   "id": "930af935c5",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "nest Baby Diapers Nest Chlorine-Free Baby Diapers Size 3",
+   "brand": "Nest",
+   "line": null,
+   "sizes": [
+    "3"
+   ],
+   "count_min": 62,
+   "count_max": 62,
+   "price": 47.47,
+   "original_price": 49.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 76.6,
+   "cents_max": 76.6,
+   "flags": []
+  },
+  {
+   "id": "77e19cb9d5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3617,7 +4543,7 @@
    "flags": []
   },
   {
-   "id": "a14079e89b",
+   "id": "0c4b161fe8",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3639,7 +4565,7 @@
    "flags": []
   },
   {
-   "id": "eda769e139",
+   "id": "72a20cdb5e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3661,7 +4587,7 @@
    "flags": []
   },
   {
-   "id": "01bd01295d",
+   "id": "cb3b329ea2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3683,7 +4609,7 @@
    "flags": []
   },
   {
-   "id": "b76e18caa3",
+   "id": "57f352f401",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3705,7 +4631,29 @@
    "flags": []
   },
   {
-   "id": "480430de27",
+   "id": "35594e4d71",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "7"
+   ],
+   "count_min": 42,
+   "count_max": 42,
+   "price": 34.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 83.3,
+   "cents_max": 83.3,
+   "flags": []
+  },
+  {
+   "id": "613ee44b2f",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3727,7 +4675,95 @@
    "flags": []
   },
   {
-   "id": "8f4d83d1e9",
+   "id": "51305268d7",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Pampers Cruisers 360 Baby Diapers",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 48,
+   "count_max": 48,
+   "price": 40.84,
+   "original_price": 42.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 85.1,
+   "cents_max": 85.1,
+   "flags": []
+  },
+  {
+   "id": "73a22a4809",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "nest Baby Diapers Nest Chlorine-Free Baby Diapers Size 4",
+   "brand": "Nest",
+   "line": null,
+   "sizes": [
+    "4"
+   ],
+   "count_min": 54,
+   "count_max": 54,
+   "price": 47.47,
+   "original_price": 49.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 87.9,
+   "cents_max": 87.9,
+   "flags": []
+  },
+  {
+   "id": "27e5f4ede8",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies OverNites Baby Diapers | 4",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [
+    "4"
+   ],
+   "count_min": 21,
+   "count_max": 21,
+   "price": 18.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 90.4,
+   "cents_max": 90.4,
+   "flags": []
+  },
+  {
+   "id": "6f41b57e78",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Pampers Cruisers 360 Baby Diapers | 7",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "7"
+   ],
+   "count_min": 44,
+   "count_max": 44,
+   "price": 40.84,
+   "original_price": 42.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 92.8,
+   "cents_max": 92.8,
+   "flags": []
+  },
+  {
+   "id": "19b1496fb3",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3749,7 +4785,7 @@
    "flags": []
   },
   {
-   "id": "ece449f271",
+   "id": "319f62f624",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3771,7 +4807,29 @@
    "flags": []
   },
   {
-   "id": "bd93d2007b",
+   "id": "e41589213e",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers Jumbo Pack | 5",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 19,
+   "count_max": 19,
+   "price": 17.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 94.7,
+   "cents_max": 94.7,
+   "flags": []
+  },
+  {
+   "id": "06ba575a1e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3793,7 +4851,73 @@
    "flags": []
   },
   {
-   "id": "2f437cbed9",
+   "id": "e52dfa5a68",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Pampers Swaddlers Overnight Baby Diapers | 6",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 42,
+   "count_max": 42,
+   "price": 39.89,
+   "original_price": 41.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 95.0,
+   "cents_max": 95.0,
+   "flags": []
+  },
+  {
+   "id": "5e3c13e75c",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies Little Movers Baby Diapers Jumbo Pack | 6",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 16,
+   "count_max": 16,
+   "price": 15.29,
+   "original_price": 16.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 95.6,
+   "cents_max": 95.6,
+   "flags": []
+  },
+  {
+   "id": "61a3b5b16b",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies OverNites Baby Diapers | 5",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [
+    "5"
+   ],
+   "count_min": 18,
+   "count_max": 18,
+   "price": 18.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 105.5,
+   "cents_max": 105.5,
+   "flags": []
+  },
+  {
+   "id": "7ad5f86e3a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3815,7 +4939,7 @@
    "flags": []
   },
   {
-   "id": "88c77d5fc9",
+   "id": "d391c7454c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3837,7 +4961,51 @@
    "flags": []
   },
   {
-   "id": "5ab480fec6",
+   "id": "9900f1c89a",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "nest Baby Diapers Nest Chlorine-Free Baby Diapers Size 5",
+   "brand": "Nest",
+   "line": null,
+   "sizes": [
+    "5"
+   ],
+   "count_min": 44,
+   "count_max": 44,
+   "price": 47.47,
+   "original_price": 49.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 107.9,
+   "cents_max": 107.9,
+   "flags": []
+  },
+  {
+   "id": "6db643a0f7",
+   "source": "online",
+   "store_id": "well-ca",
+   "merchant": "Well.ca",
+   "name": "Huggies OverNites Baby Diapers | 6",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [
+    "6"
+   ],
+   "count_min": 15,
+   "count_max": 15,
+   "price": 18.99,
+   "original_price": 19.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 126.6,
+   "cents_max": 126.6,
+   "flags": []
+  },
+  {
+   "id": "ee159aeb70",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3866,7 +5034,7 @@
    ]
   },
   {
-   "id": "50e4d05296",
+   "id": "43ee653452",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -3896,84 +5064,16 @@
    ]
   },
   {
-   "id": "f509493d50",
-   "source": "flyer",
-   "store_id": "maxi",
-   "merchant": "Maxi",
-   "name": "COUCHES PAMPERS | DIAPERS, 38-124 un.",
-   "brand": "Pampers",
-   "line": null,
-   "sizes": [],
-   "count_min": 38,
-   "count_max": 124,
-   "price": 28.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-24",
-   "cents_min": 23.4,
-   "cents_max": 76.3,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "53bcf24559",
-   "source": "flyer",
-   "store_id": "brunet",
-   "merchant": "Brunet",
-   "name": "HUGGIES Couches sélectionnées",
-   "brand": "Huggies",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 12.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-24",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "c4ee8e28e9",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Huggies Little Movers Diapers - Disney The Lion King - Size 3",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "3"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 12.99,
-   "original_price": 18.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "742b0eb5b4",
+   "id": "2b83da301d",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
    "name": "Huggies Little Snugglers Baby Diapers",
    "brand": "Huggies",
    "line": "Little Snugglers",
-   "sizes": [],
+   "sizes": [
+    "N"
+   ],
    "count_min": null,
    "count_max": null,
    "price": 12.99,
@@ -3984,50 +5084,48 @@
    "cents_min": null,
    "cents_max": null,
    "flags": [
-    "count unclear",
-    "size unclear"
+    "count unclear"
    ]
   },
   {
-   "id": "449239aa00",
-   "source": "flyer",
-   "store_id": null,
-   "merchant": "Familiprix Santé",
-   "name": "HUGGIES selected refills",
+   "id": "06dd571699",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Snugglers Baby Diapers",
    "brand": "Huggies",
-   "line": null,
-   "sizes": [],
+   "line": "Little Snugglers",
+   "sizes": [
+    "1"
+   ],
    "count_min": null,
    "count_max": null,
-   "price": 13.99,
-   "original_price": null,
-   "sale_story": "JUSQU'À 20% DE RABAIS",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-24",
+   "price": 12.99,
+   "original_price": 18.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
    "cents_min": null,
    "cents_max": null,
    "flags": [
-    "count unclear",
-    "size unclear",
-    "unknown store"
+    "count unclear"
    ]
   },
   {
-   "id": "f6b9da02a7",
+   "id": "58267a9e65",
    "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "ATTITUDE Baby leaves Diapers Unscented 2 Size | 1-2",
-   "brand": "Attitude",
-   "line": null,
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Snugglers Baby Diapers",
+   "brand": "Huggies",
+   "line": "Little Snugglers",
    "sizes": [
-    "1",
     "2"
    ],
    "count_min": null,
    "count_max": null,
-   "price": 15.29,
-   "original_price": 16.99,
+   "price": 12.99,
+   "original_price": 18.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -4038,148 +5136,7 @@
    ]
   },
   {
-   "id": "646b659a7b",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "ATTITUDE Baby leaves Diapers Unscented Newborn Size | 9 lbs (4kg)",
-   "brand": "Attitude",
-   "line": null,
-   "sizes": [
-    "9"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 15.29,
-   "original_price": 16.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "5eea403601",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "ATTITUDE Baby leaves Diapers Unscented Size | 3",
-   "brand": "Attitude",
-   "line": null,
-   "sizes": [
-    "3"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 15.29,
-   "original_price": 16.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "2c92757e2b",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "ATTITUDE Baby leaves Diapers Unscented Size | 5",
-   "brand": "Attitude",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 15.29,
-   "original_price": 16.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "830b1929a2",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies Little Movers Baby Diapers Jumbo Pack | 6",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 15.29,
-   "original_price": 16.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "1639913f79",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies Snug&Dry Baby Diapers Jumbo Pack | 2",
-   "brand": "Huggies",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 15.29,
-   "original_price": 16.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "c7aa938a88",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies Snug&Dry Baby Diapers Jumbo Pack | 3",
-   "brand": "Huggies",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 15.29,
-   "original_price": 16.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "db7af0bdca",
+   "id": "599a12f5ec",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4209,7 +5166,7 @@
    ]
   },
   {
-   "id": "1698fa69d8",
+   "id": "c3c9c21bb9",
    "source": "flyer",
    "store_id": "uniprix",
    "merchant": "Uniprix",
@@ -4232,299 +5189,21 @@
    ]
   },
   {
-   "id": "87cc881fac",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Aleva Naturals Bamboo Baby Diapers | 2",
-   "brand": "Aleva",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 16.64,
-   "original_price": 18.49,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "a9d216f59a",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Aleva Naturals Bamboo Baby Diapers | 3",
-   "brand": "Aleva",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 16.64,
-   "original_price": 18.49,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "eaa00e1655",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Aleva Naturals Bamboo Baby Diapers | 4",
-   "brand": "Aleva",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 16.64,
-   "original_price": 18.49,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "c6c4ba61a9",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Aleva Naturals Bamboo Baby Diapers | Newborn-1",
-   "brand": "Aleva",
-   "line": null,
-   "sizes": [
-    "N"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 16.64,
-   "original_price": 18.49,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "f9fc2579da",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies Little Snugglers Baby Diapers",
-   "brand": "Huggies",
-   "line": "Little Snugglers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 17.09,
-   "original_price": 17.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "de701be30e",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies Little Movers Baby Diapers Jumbo Pack | 5",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 17.99,
-   "original_price": 19.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "d56304b972",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | 2",
-   "brand": "Huggies",
-   "line": "Little Snugglers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 18.99,
-   "original_price": 19.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "21199e97ca",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | 3",
-   "brand": "Huggies",
-   "line": "Little Snugglers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 18.99,
-   "original_price": 19.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "ede80ff071",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | Newborn",
-   "brand": "Huggies",
-   "line": "Little Snugglers",
-   "sizes": [
-    "N"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 18.99,
-   "original_price": 19.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "f651e92a2d",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies OverNites Baby Diapers | 4",
-   "brand": "Huggies",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 18.99,
-   "original_price": 19.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "66e28142ee",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies OverNites Baby Diapers | 5",
-   "brand": "Huggies",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 18.99,
-   "original_price": 19.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "7e7c47c102",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies OverNites Baby Diapers | 6",
-   "brand": "Huggies",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 18.99,
-   "original_price": 19.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "d3add1b5ee",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Pampers Swaddlers Preemie Baby Diapers",
+   "id": "f6817f5539",
+   "source": "flyer",
+   "store_id": "pharmaprix",
+   "merchant": "Pharmaprix",
+   "name": "PAMPERS Jumbo Diapers or Training Underwear",
    "brand": "Pampers",
-   "line": "Swaddlers",
+   "line": null,
    "sizes": [],
    "count_min": null,
    "count_max": null,
-   "price": 19.79,
-   "original_price": 21.99,
+   "price": 15.99,
+   "original_price": null,
    "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-31",
    "cents_min": null,
    "cents_max": null,
    "flags": [
@@ -4533,7 +5212,7 @@
    ]
   },
   {
-   "id": "72df7e9e18",
+   "id": "d9b08980fd",
    "source": "flyer",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4546,8 +5225,8 @@
    "price": 19.88,
    "original_price": null,
    "sale_story": "",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-25",
+   "valid_from": "2026-12-25",
+   "valid_to": "2026-12-31",
    "cents_min": null,
    "cents_max": null,
    "flags": [
@@ -4556,7 +5235,7 @@
    ]
   },
   {
-   "id": "f4b080de5f",
+   "id": "e6d7ec6123",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4580,7 +5259,7 @@
    ]
   },
   {
-   "id": "203ed2f0ae",
+   "id": "73084c6426",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4604,7 +5283,7 @@
    ]
   },
   {
-   "id": "fbf3fe7004",
+   "id": "e67d4b1425",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4627,7 +5306,7 @@
    ]
   },
   {
-   "id": "95fc0f5e26",
+   "id": "2ec668093c",
    "source": "flyer",
    "store_id": "jean-coutu",
    "merchant": "Jean Coutu",
@@ -4650,7 +5329,7 @@
    ]
   },
   {
-   "id": "f871313c16",
+   "id": "43b04860de",
    "source": "flyer",
    "store_id": "proxim",
    "merchant": "Proxim",
@@ -4673,7 +5352,7 @@
    ]
   },
   {
-   "id": "d7e18d25a8",
+   "id": "edc6edfb86",
    "source": "flyer",
    "store_id": "brunet",
    "merchant": "Brunet",
@@ -4696,7 +5375,7 @@
    ]
   },
   {
-   "id": "445086e005",
+   "id": "293e26b269",
    "source": "flyer",
    "store_id": "jean-coutu",
    "merchant": "Jean Coutu",
@@ -4719,21 +5398,21 @@
    ]
   },
   {
-   "id": "12ca4ea349",
+   "id": "d7d0097d41",
    "source": "flyer",
-   "store_id": "super-c",
-   "merchant": "Super C",
-   "name": "couches pour bébé Pampers | Pampers baby diapers",
-   "brand": "Pampers",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Grande boîte de couches Huggies",
+   "brand": "Huggies",
    "line": null,
    "sizes": [],
    "count_min": null,
    "count_max": null,
-   "price": 24.99,
-   "original_price": null,
-   "sale_story": "100 points",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-24",
+   "price": 26.98,
+   "original_price": 32.98,
+   "sale_story": "Rollback",
+   "valid_from": "2026-12-25",
+   "valid_to": "2026-12-31",
    "cents_min": null,
    "cents_max": null,
    "flags": [
@@ -4742,7 +5421,53 @@
    ]
   },
   {
-   "id": "f61951ef5c",
+   "id": "58f86e35d3",
+   "source": "flyer",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies superpack diapers",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 26.98,
+   "original_price": 32.98,
+   "sale_story": "Rollback",
+   "valid_from": "2026-12-25",
+   "valid_to": "2026-12-31",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "5efbcc6e73",
+   "source": "flyer",
+   "store_id": "pharmaprix",
+   "merchant": "Pharmaprix",
+   "name": "HUGGIES super Super Boxed Diapers",
+   "brand": "Huggies",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 26.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "2026-12-26",
+   "valid_to": "2026-12-31",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ]
+  },
+  {
+   "id": "f10ebc3084",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4766,7 +5491,7 @@
    ]
   },
   {
-   "id": "2b9e8deadb",
+   "id": "f75deb5270",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4790,7 +5515,7 @@
    ]
   },
   {
-   "id": "b1f2c3cb16",
+   "id": "39ea386a1b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4814,7 +5539,7 @@
    ]
   },
   {
-   "id": "a5b7548b2c",
+   "id": "80ec2d6a54",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4838,7 +5563,7 @@
    ]
   },
   {
-   "id": "c06241649b",
+   "id": "a04b1ad514",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4862,7 +5587,7 @@
    ]
   },
   {
-   "id": "7a90427de7",
+   "id": "b3e379368b",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4886,7 +5611,7 @@
    ]
   },
   {
-   "id": "ab5f119af7",
+   "id": "c0a5e4f2ab",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4910,7 +5635,7 @@
    ]
   },
   {
-   "id": "6e43e63b42",
+   "id": "489db2cffc",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4934,7 +5659,7 @@
    ]
   },
   {
-   "id": "eac3f789ea",
+   "id": "dfccbdb168",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -4958,88 +5683,19 @@
    ]
   },
   {
-   "id": "daf4eaaeb9",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Huggies Little Movers Diapers",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "c0e6c9007f",
+   "id": "2f0e9d9f60",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
    "name": "Huggies Little Movers HuggFit 360° Diapers",
    "brand": "Huggies",
    "line": "Little Movers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "b8dc75038e",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Baby Dry Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Baby-Dry",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "4a80b905b9",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Diapers - Size 2 - 74's",
-   "brand": "Pampers",
-   "line": "Amore",
    "sizes": [
-    "2"
+    "6"
    ],
    "count_min": null,
    "count_max": null,
-   "price": 35.99,
+   "price": 34.99,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -5051,43 +5707,19 @@
    ]
   },
   {
-   "id": "0ccb34fc93",
+   "id": "0902754489",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
-   "name": "Pampers AMORE Diapers - Size 3 - 66's",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [
-    "3"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "6c30608ea3",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Diapers - Size 4 - 58's",
-   "brand": "Pampers",
-   "line": "Amore",
+   "name": "Huggies Little Movers HuggFit 360° Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
    "sizes": [
     "4"
    ],
    "count_min": null,
    "count_max": null,
-   "price": 35.99,
+   "price": 34.99,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -5099,17 +5731,19 @@
    ]
   },
   {
-   "id": "8f3a4c55af",
+   "id": "da4b0adcb4",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
-   "name": "Pampers AMORE Disposable Diapers - New Born - 76's",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [],
+   "name": "Huggies Little Movers HuggFit 360° Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "5"
+   ],
    "count_min": null,
    "count_max": null,
-   "price": 35.99,
+   "price": 34.99,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -5117,22 +5751,23 @@
    "cents_min": null,
    "cents_max": null,
    "flags": [
-    "count unclear",
-    "size unclear"
+    "count unclear"
    ]
   },
   {
-   "id": "11dc27d48b",
+   "id": "75e9b1d838",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
-   "name": "Pampers Cruisers 360° Diapers",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [],
+   "name": "Huggies Little Movers HuggFit 360° Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "3"
+   ],
    "count_min": null,
    "count_max": null,
-   "price": 35.99,
+   "price": 34.99,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -5140,104 +5775,11 @@
    "cents_min": null,
    "cents_max": null,
    "flags": [
-    "count unclear",
-    "size unclear"
+    "count unclear"
    ]
   },
   {
-   "id": "59fe959221",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Swaddlers Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "ae45a89284",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Pampers Swaddlers Overnight Baby Diapers | 3",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 37.79,
-   "original_price": 41.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "efa6b357b5",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Pampers Swaddlers Overnight Baby Diapers | 4",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 39.89,
-   "original_price": 41.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "b0815df36d",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Pampers Swaddlers Overnight Baby Diapers | 6",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 39.89,
-   "original_price": 41.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "8df94654e4",
+   "id": "25e144a736",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5261,7 +5803,7 @@
    ]
   },
   {
-   "id": "cd7fbd2f0e",
+   "id": "e303e830c2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5285,7 +5827,7 @@
    ]
   },
   {
-   "id": "1395921d1b",
+   "id": "b9a9c4dd89",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5309,7 +5851,7 @@
    ]
   },
   {
-   "id": "21dbaec0a4",
+   "id": "b565a7225c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5333,7 +5875,7 @@
    ]
   },
   {
-   "id": "634cf009e3",
+   "id": "01513df49c",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5357,7 +5899,7 @@
    ]
   },
   {
-   "id": "cb42b275ff",
+   "id": "a369c46455",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5381,7 +5923,7 @@
    ]
   },
   {
-   "id": "b2842e1f11",
+   "id": "4033831641",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5405,7 +5947,7 @@
    ]
   },
   {
-   "id": "08e5cf436b",
+   "id": "13b4accd41",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5429,7 +5971,7 @@
    ]
   },
   {
-   "id": "73599a9859",
+   "id": "8b5ed33a41",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5453,7 +5995,7 @@
    ]
   },
   {
-   "id": "26a3c39f75",
+   "id": "78d2db07a0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5477,76 +6019,7 @@
    ]
   },
   {
-   "id": "d1298cf06b",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Pampers Cruisers 360 Baby Diapers",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 40.84,
-   "original_price": 42.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "86712b4a3f",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Pampers Cruisers 360 Baby Diapers | 4",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 40.84,
-   "original_price": 42.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "c23df383bb",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Pampers Cruisers 360 Baby Diapers | 7",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 40.84,
-   "original_price": 42.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "f5f6f9eea8",
+   "id": "a00427b9b5",
    "source": "flyer",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5569,7 +6042,7 @@
    ]
   },
   {
-   "id": "fbc5d31cbd",
+   "id": "6dc689a573",
    "source": "flyer",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5592,79 +6065,7 @@
    ]
   },
   {
-   "id": "a9df48b7cf",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "nest Baby Diapers Nest Chlorine-Free Baby Diapers Size 3",
-   "brand": "Nest",
-   "line": null,
-   "sizes": [
-    "3"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 47.47,
-   "original_price": 49.97,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "d06acea507",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "nest Baby Diapers Nest Chlorine-Free Baby Diapers Size 4",
-   "brand": "Nest",
-   "line": null,
-   "sizes": [
-    "4"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 47.47,
-   "original_price": 49.97,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "629505896b",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "nest Baby Diapers Nest Chlorine-Free Baby Diapers Size 5",
-   "brand": "Nest",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 47.47,
-   "original_price": 49.97,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "94e985c96f",
+   "id": "d127ff2f92",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5688,7 +6089,7 @@
    ]
   },
   {
-   "id": "669d7e2fe3",
+   "id": "ab7bb4646e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5712,7 +6113,7 @@
    ]
   },
   {
-   "id": "0251dc7a51",
+   "id": "8ad6ddb8af",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -5733,147 +6134,6 @@
    "cents_max": null,
    "flags": [
     "count unclear"
-   ]
-  },
-  {
-   "id": "d2948aafe2",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Pure Baby Diapers, Size 2 (12-18 Lbs), 186, Up To 100% Leakproof, Premium Hypoallergenic Soft Diapers White",
-   "brand": "Pampers",
-   "line": "Pure",
-   "sizes": [
-    "2"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 73.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "4c7527a0cb",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Pure Baby Diapers, Size 3 (16-28 Lbs), 168, Up To 100% Leakproof, Premium Hypoallergenic Soft Diapers White",
-   "brand": "Pampers",
-   "line": "Pure",
-   "sizes": [
-    "3"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 73.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "ba5bcb8822",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Pure Baby Diapers, Size 6 (35+ Lbs), 108, Up To 100% Leakproof, Premium Hypoallergenic Soft Diapers Multi",
-   "brand": "Pampers",
-   "line": "Pure",
-   "sizes": [
-    "6"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 73.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ]
-  },
-  {
-   "id": "2734daf24a",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Aleva Naturals Bamboo Baby Diapers Mega Pack | 2",
-   "brand": "Aleva",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 75.5,
-   "original_price": 88.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "3ac6a2e7a3",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Aleva Naturals Bamboo Baby Diapers Mega Pack | 3",
-   "brand": "Aleva",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 80.09,
-   "original_price": 88.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ]
-  },
-  {
-   "id": "7b75958daa",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Aleva Naturals Bamboo Baby Diapers Mega Pack | 4",
-   "brand": "Aleva",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 80.09,
-   "original_price": 88.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
    ]
   }
  ]
