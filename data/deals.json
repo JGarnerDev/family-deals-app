@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T11:40:39-05:00",
+ "updated_at": "2026-12-24T16:49:44-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -385,29 +385,6 @@
    "count_max": 168,
    "price": 41.97,
    "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 25.0,
-   "cents_max": 25.0,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "d15e3fd896",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Snug & Dry Baby Diapers, Size 4 (20-32 Lbs), 180 Count White",
-   "brand": "Huggies",
-   "line": "Snug & Dry",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 180,
-   "count_max": 180,
-   "price": 44.94,
-   "original_price": 49.94,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -2252,29 +2229,6 @@
    "pictured": null
   },
   {
-   "id": "60a3882d3b",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Diapers - Cruisers 360° - Size 6, 108 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Ea",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 108,
-   "count_max": 108,
-   "price": 44.94,
-   "original_price": 54.94,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 41.6,
-   "cents_max": 41.6,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "9a9c1b8127",
    "source": "online",
    "store_id": "well-ca",
@@ -3124,29 +3078,6 @@
    "count_max": 88,
    "price": 42.97,
    "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 48.8,
-   "cents_max": 48.8,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "13f838bdb2",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Diapers - Cruisers 360° - Size 7, 92 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "7"
-   ],
-   "count_min": 92,
-   "count_max": 92,
-   "price": 44.94,
-   "original_price": 54.94,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -6099,7 +6030,7 @@
    "pictured": null
   },
   {
-   "id": "2f0e9d9f60",
+   "id": "0902754489",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -6107,7 +6038,7 @@
    "brand": "Huggies",
    "line": "Little Movers",
    "sizes": [
-    "6"
+    "4"
    ],
    "count_min": null,
    "count_max": null,
@@ -6149,7 +6080,7 @@
    "pictured": null
   },
   {
-   "id": "0902754489",
+   "id": "2f0e9d9f60",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -6157,7 +6088,7 @@
    "brand": "Huggies",
    "line": "Little Movers",
    "sizes": [
-    "4"
+    "6"
    ],
    "count_min": null,
    "count_max": null,
