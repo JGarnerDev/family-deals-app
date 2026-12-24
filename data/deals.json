@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T11:10:23-05:00",
+ "updated_at": "2026-12-24T11:21:50-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -5602,7 +5602,7 @@
    "pictured": null
   },
   {
-   "id": "58267a9e65",
+   "id": "2b83da301d",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -5610,7 +5610,7 @@
    "brand": "Huggies",
    "line": "Little Snugglers",
    "sizes": [
-    "2"
+    "N"
    ],
    "count_min": null,
    "count_max": null,
@@ -5627,7 +5627,7 @@
    "pictured": null
   },
   {
-   "id": "2b83da301d",
+   "id": "58267a9e65",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -5635,7 +5635,7 @@
    "brand": "Huggies",
    "line": "Little Snugglers",
    "sizes": [
-    "N"
+    "2"
    ],
    "count_min": null,
    "count_max": null,
@@ -5806,7 +5806,10 @@
     "count unclear",
     "size unclear"
    ],
-   "pictured": null
+   "pictured": {
+    "size": "N",
+    "count": 84
+   }
   },
   {
    "id": "43b04860de",
@@ -5884,7 +5887,10 @@
     "count unclear",
     "size unclear"
    ],
-   "pictured": null
+   "pictured": {
+    "size": "N",
+    "count": 84
+   }
   },
   {
    "id": "d7d0097d41",
