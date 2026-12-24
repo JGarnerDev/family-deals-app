@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T19:37:24-05:00",
+ "updated_at": "2026-12-23T19:38:51-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -295,28 +295,6 @@
    "flags": []
   },
   {
-   "id": "9d47049857",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 4, Mega Carton, 180 Count Multi-Color Size 4",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "4"
-   ],
-   "count_min": 180,
-   "count_max": 180,
-   "price": 41.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 23.3,
-   "cents_max": 23.3,
-   "flags": []
-  },
-  {
    "id": "4f81814cc7",
    "source": "online",
    "store_id": "walmart",
@@ -559,6 +537,28 @@
    "flags": []
   },
   {
+   "id": "80e9684642",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Rascals Premium Absorbent Baby Diapers, Size 2, Small Carton, 72 Count Multi-Color",
+   "brand": "Rascals",
+   "line": null,
+   "sizes": [
+    "2"
+   ],
+   "count_min": 72,
+   "count_max": 72,
+   "price": 19.88,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 27.6,
+   "cents_max": 27.6,
+   "flags": []
+  },
+  {
    "id": "ab7d167ad2",
    "source": "online",
    "store_id": "walmart",
@@ -661,28 +661,6 @@
    "count_max": 96,
    "price": 26.98,
    "original_price": 32.98,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 28.1,
-   "cents_max": 28.1,
-   "flags": []
-  },
-  {
-   "id": "dca6469f75",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 4, Carton, 124 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "4"
-   ],
-   "count_min": 124,
-   "count_max": 124,
-   "price": 34.88,
-   "original_price": null,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -4761,30 +4739,6 @@
    "flags": [
     "count unclear",
     "size unclear"
-   ]
-  },
-  {
-   "id": "24a7595771",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Special Delivery Hypoallergenic Baby Diapers, Size 2, 64 Ct White Size 1",
-   "brand": "Huggies",
-   "line": "Special Delivery",
-   "sizes": [
-    "1"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 29.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
    ]
   },
   {
