@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T11:21:50-05:00",
+ "updated_at": "2026-12-24T11:40:39-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -2876,29 +2876,6 @@
    "pictured": null
   },
   {
-   "id": "24f3f75aac",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Disposable Diapers - New Born - 76's",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [
-    "N"
-   ],
-   "count_min": 76,
-   "count_max": 76,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 47.4,
-   "cents_max": 47.4,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "a06be99796",
    "source": "online",
    "store_id": "well-ca",
@@ -3106,6 +3083,29 @@
    "valid_to": "",
    "cents_min": 48.5,
    "cents_max": 48.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "8692f2ed5d",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers AMORE Diapers - Size 2 - 74's",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 74,
+   "count_max": 74,
+   "price": 35.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 48.6,
+   "cents_max": 48.6,
    "flags": [],
    "pictured": null
   },
