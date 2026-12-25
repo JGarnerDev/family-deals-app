@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:49:44-05:00",
+ "updated_at": "2026-12-25T11:44:08-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -210,6 +210,29 @@
    "pictured": null
   },
   {
+   "id": "605319e5f0",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Newborn Diapers Size 1 160 Count",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "1"
+   ],
+   "count_min": 160,
+   "count_max": 160,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 21.9,
+   "cents_max": 21.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "80bc7e14a0",
    "source": "online",
    "store_id": "walmart",
@@ -302,48 +325,25 @@
    "pictured": null
   },
   {
-   "id": "2fa7ef270a",
+   "id": "346813bc42",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size 2, 192 Count White & Blue",
+   "name": "Pampers Swaddlers Diapers, Size 2 (12-18 Lbs), 144 Count, Ultra Absorbent Disposable Baby Diaper",
    "brand": "Pampers",
    "line": "Swaddlers",
    "sizes": [
     "2"
    ],
-   "count_min": 192,
-   "count_max": 192,
-   "price": 44.94,
-   "original_price": 54.94,
+   "count_min": 144,
+   "count_max": 144,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
-   "cents_min": 23.4,
-   "cents_max": 23.4,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "1c1a6a1935",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size 3 (16-28 Lbs), 192 Count, Ultra Absorbent Disposable Baby Diaper White & Blue",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "3"
-   ],
-   "count_min": 192,
-   "count_max": 192,
-   "price": 44.94,
-   "original_price": 54.94,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 23.4,
-   "cents_max": 23.4,
+   "cents_min": 24.3,
+   "cents_max": 24.3,
    "flags": [],
    "pictured": null
   },
@@ -384,29 +384,6 @@
    "count_min": 168,
    "count_max": 168,
    "price": 41.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 25.0,
-   "cents_max": 25.0,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "0eb9202a40",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Newborn Diapers Size 1 160 Count",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "1"
-   ],
-   "count_min": 160,
-   "count_max": 160,
-   "price": 39.97,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -463,6 +440,29 @@
    "pictured": null
   },
   {
+   "id": "651f81812a",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Diapers, Size S0 (0-10 Lbs), 136 Count, Absorbent, Keeps Baby Dry And Comfortable, Pediatrician Recommended Skin Safe Disposable Bab",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "N"
+   ],
+   "count_min": 136,
+   "count_max": 136,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 25.7,
+   "cents_max": 25.7,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "35e1aac90e",
    "source": "online",
    "store_id": "walmart",
@@ -482,6 +482,52 @@
    "valid_to": "",
    "cents_min": 26.2,
    "cents_max": 26.2,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "91b35a4b77",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 3, 132 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Ea",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 132,
+   "count_max": 132,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 26.5,
+   "cents_max": 26.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "1abdcc0e2a",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Active Baby Diapers, Size 3, 132 Count",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 132,
+   "count_max": 132,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 26.5,
+   "cents_max": 26.5,
    "flags": [],
    "pictured": null
   },
@@ -528,29 +574,6 @@
    "valid_to": "",
    "cents_min": 27.7,
    "cents_max": 27.7,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "9460088b5d",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size 2 (12-18 Lbs), 144 Count, Ultra Absorbent Disposable Baby Diaper",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "2"
-   ],
-   "count_min": 144,
-   "count_max": 144,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 27.8,
-   "cents_max": 27.8,
    "flags": [],
    "pictured": null
   },
@@ -673,6 +696,52 @@
    "pictured": null
   },
   {
+   "id": "72fb8bb55c",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Diapers, Size 2, 192 Count White & Blue",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 192,
+   "count_max": 192,
+   "price": 54.94,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 28.6,
+   "cents_max": 28.6,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "1ca0f70a9b",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Diapers, Size 3 (16-28 Lbs), 192 Count, Ultra Absorbent Disposable Baby Diaper White & Blue",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 192,
+   "count_max": 192,
+   "price": 54.94,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 28.6,
+   "cents_max": 28.6,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "5b9fb0b20d",
    "source": "online",
    "store_id": "walmart",
@@ -687,6 +756,29 @@
    "count_max": 144,
    "price": 41.97,
    "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 29.1,
+   "cents_max": 29.1,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "72d48eb3e6",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Swaddlers 360° - Size 3, 120 Count, Up To 100% Leakproof Comfy Dry Fit, Ez Off Tabs Designed For Easy Changes, Pull On Diaper White",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 120,
+   "count_max": 120,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -768,119 +860,53 @@
    }
   },
   {
-   "id": "f41fa672c1",
+   "id": "7bacfb2376",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size S0 (0-10 Lbs), 136 Count, Absorbent, Keeps Baby Dry And Comfortable, Pediatrician Recommended Skin Safe Disposable Bab",
+   "name": "Pampers Swaddlers Diapers, Size 4 (22-37 Lbs), 116 Count, Ultra Absorbent Disposable Infant Diaper",
    "brand": "Pampers",
    "line": "Swaddlers",
-   "sizes": [
-    "N"
-   ],
-   "count_min": 136,
-   "count_max": 136,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 29.4,
-   "cents_max": 29.4,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "f40c0edb9e",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Diapers - Cruisers 360° - Size 4, 152 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Ea",
-   "brand": "Pampers",
-   "line": "Cruisers",
    "sizes": [
     "4"
    ],
-   "count_min": 152,
-   "count_max": 152,
-   "price": 44.94,
-   "original_price": 54.94,
+   "count_min": 116,
+   "count_max": 116,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
-   "cents_min": 29.6,
-   "cents_max": 29.6,
+   "cents_min": 30.1,
+   "cents_max": 30.1,
    "flags": [],
    "pictured": null
   },
   {
-   "id": "e51509f0c7",
+   "id": "8c8a513997",
    "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Diapers - Cruisers 360° - Size 3, 132 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Ea",
-   "brand": "Pampers",
-   "line": "Cruisers",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers HuggFit 360° Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
    "sizes": [
     "3"
    ],
-   "count_min": 132,
-   "count_max": 132,
-   "price": 39.97,
-   "original_price": null,
+   "count_min": 76,
+   "count_max": 76,
+   "price": 22.99,
+   "original_price": 34.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
-   "cents_min": 30.3,
-   "cents_max": 30.3,
+   "cents_min": 30.2,
+   "cents_max": 30.2,
    "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "f99b3e15d3",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Active Baby Diapers, Size 3, 132 Count",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "3"
-   ],
-   "count_min": 132,
-   "count_max": 132,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 30.3,
-   "cents_max": 30.3,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "179a5a6722",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size S5 (20-37 Lbs), 148 Count, Absorbent, Keeps Baby Dry And Comfortable, Pediatrician Recommended Skin Safe Disposable Ba",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 148,
-   "count_max": 148,
-   "price": 44.94,
-   "original_price": 54.94,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 30.4,
-   "cents_max": 30.4,
-   "flags": [],
-   "pictured": null
+   "pictured": {
+    "size": "3",
+    "count": 76
+   }
   },
   {
    "id": "5fd966774b",
@@ -1205,25 +1231,25 @@
    "pictured": null
   },
   {
-   "id": "f93ad45501",
+   "id": "0e275f2df6",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
-   "name": "Pampers Diapers - Swaddlers 360° - Size 3, 120 Count, Up To 100% Leakproof Comfy Dry Fit, Ez Off Tabs Designed For Easy Changes, Pull On Diaper White",
+   "name": "Pampers Diapers - Cruisers 360° - Size 4, 108 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Ea",
    "brand": "Pampers",
-   "line": "Swaddlers",
+   "line": "Cruisers",
    "sizes": [
-    "3"
+    "4"
    ],
-   "count_min": 120,
-   "count_max": 120,
-   "price": 39.97,
-   "original_price": null,
+   "count_min": 108,
+   "count_max": 108,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
-   "cents_min": 33.3,
-   "cents_max": 33.3,
+   "cents_min": 32.4,
+   "cents_max": 32.4,
    "flags": [],
    "pictured": null
   },
@@ -1300,29 +1326,6 @@
    "pictured": null
   },
   {
-   "id": "5f974c742a",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size 4 (22-37 Lbs), 116 Count, Ultra Absorbent Disposable Infant Diaper",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 116,
-   "count_max": 116,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 34.5,
-   "cents_max": 34.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "d7297f61e9",
    "source": "online",
    "store_id": "walmart",
@@ -1383,6 +1386,52 @@
    "count_max": 120,
    "price": 41.97,
    "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 35.0,
+   "cents_max": 35.0,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "ee595f0e15",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Swaddlers 360° - Size 4, 100 Count, Up To 100% Leakproof Comfy Dry Fit, Ez Off Tabs Designed For Easy Changes, Pull On Diaper White",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 100,
+   "count_max": 100,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 35.0,
+   "cents_max": 35.0,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "26aa2eaec3",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Diapers, Size 5 (27+ Lbs), 100 Count, Ultra Absorbent Disposable Infant Diaper",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 100,
+   "count_max": 100,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -1579,25 +1628,71 @@
    "pictured": null
   },
   {
-   "id": "fb854b6ba7",
+   "id": "f95deb2f46",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
-   "name": "Pampers Diapers - Cruisers 360° - Size 4, 108 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Ea",
+   "name": "Pampers Diapers - Cruisers 360° - Size 5, 96 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
    "brand": "Pampers",
    "line": "Cruisers",
    "sizes": [
-    "4"
+    "5"
    ],
-   "count_min": 108,
-   "count_max": 108,
-   "price": 39.97,
+   "count_min": 96,
+   "count_max": 96,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 36.4,
+   "cents_max": 36.4,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "8b5356b885",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers AMORE Diapers - Size 2 - 74's",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 74,
+   "count_max": 74,
+   "price": 26.99,
+   "original_price": 35.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 36.5,
+   "cents_max": 36.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "2644057cae",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Diapers, Size S5 (20-37 Lbs), 148 Count, Absorbent, Keeps Baby Dry And Comfortable, Pediatrician Recommended Skin Safe Disposable Ba",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 148,
+   "count_max": 148,
+   "price": 54.94,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
-   "cents_min": 37.0,
-   "cents_max": 37.0,
+   "cents_min": 37.1,
+   "cents_max": 37.1,
    "flags": [],
    "pictured": null
   },
@@ -1665,29 +1760,6 @@
    "count_max": 96,
    "price": 35.99,
    "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 37.5,
-   "cents_max": 37.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "729d7de7f8",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size S6 (26-50 Lbs), 120 Count, Absorbent, Keeps Baby Dry And Comfortable, Pediatrician Recommended Skin Safe Disposable Ba",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 120,
-   "count_max": 120,
-   "price": 44.94,
-   "original_price": 54.94,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -1835,6 +1907,52 @@
    "pictured": null
   },
   {
+   "id": "1de0afabb4",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Swaddlers 360° - Size 5, 88 Count, Up To 100% Leakproof Comfy Dry Fit, Ez Off Tabs Designed For Easy Changes, Pull On Diaper White 5",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 88,
+   "count_max": 88,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 39.7,
+   "cents_max": 39.7,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "c76a699029",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Zzz Overnight Diapers, Size 5 (20-37 Lbs), 88 Count, Nighttime Protection Disposable Baby Diaper",
+   "brand": "Pampers",
+   "line": null,
+   "sizes": [
+    "5"
+   ],
+   "count_min": 88,
+   "count_max": 88,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 39.7,
+   "cents_max": 39.7,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "96892742e2",
    "source": "online",
    "store_id": "walmart",
@@ -1877,52 +1995,6 @@
    "valid_to": "",
    "cents_min": 39.8,
    "cents_max": 39.8,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "05b564f83a",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Diapers - Swaddlers 360° - Size 4, 100 Count, Up To 100% Leakproof Comfy Dry Fit, Ez Off Tabs Designed For Easy Changes, Pull On Diaper White",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 100,
-   "count_max": 100,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 40.0,
-   "cents_max": 40.0,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "a2283397ec",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size 5 (27+ Lbs), 100 Count, Ultra Absorbent Disposable Infant Diaper",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 100,
-   "count_max": 100,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 40.0,
-   "cents_max": 40.0,
    "flags": [],
    "pictured": null
   },
@@ -2183,6 +2255,29 @@
    "pictured": null
   },
   {
+   "id": "de83aa8be4",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers AMORE Diapers - Size 3 - 66's",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 66,
+   "count_max": 66,
+   "price": 26.99,
+   "original_price": 35.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 40.9,
+   "cents_max": 40.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "768f9eff87",
    "source": "online",
    "store_id": "walmart",
@@ -2202,29 +2297,6 @@
    "valid_to": "",
    "cents_min": 41.4,
    "cents_max": 41.4,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "073734f134",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Diapers - Cruisers 360° - Size 5, 96 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 96,
-   "count_max": 96,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 41.6,
-   "cents_max": 41.6,
    "flags": [],
    "pictured": null
   },
@@ -2312,6 +2384,29 @@
    "count_max": 64,
    "price": 26.98,
    "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 42.2,
+   "cents_max": 42.2,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "d97a9fbadd",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 64,
+   "count_max": 64,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -2409,6 +2504,29 @@
    "valid_to": "",
    "cents_min": 43.6,
    "cents_max": 43.6,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "c52f1fe066",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Diapers, Size 6 (35+ Lbs), 80 Count, Ultra Absorbent Disposable Infant Diaper 6",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 80,
+   "count_max": 80,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 43.7,
+   "cents_max": 43.7,
    "flags": [],
    "pictured": null
   },
@@ -2574,29 +2692,6 @@
    "pictured": null
   },
   {
-   "id": "034948530d",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Active Baby Diapers, Size 7, 100 Count White & Blue",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "7"
-   ],
-   "count_min": 100,
-   "count_max": 100,
-   "price": 44.94,
-   "original_price": 54.94,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 44.9,
-   "cents_max": 44.9,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "7889bdaa42",
    "source": "online",
    "store_id": "well-ca",
@@ -2643,48 +2738,25 @@
    "pictured": null
   },
   {
-   "id": "75c5434997",
+   "id": "76cb4524b2",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
-   "name": "Pampers Diapers - Swaddlers 360° - Size 5, 88 Count, Up To 100% Leakproof Comfy Dry Fit, Ez Off Tabs Designed For Easy Changes, Pull On Diaper White 5",
+   "name": "Pampers Swaddlers Diapers, Size S6 (26-50 Lbs), 120 Count, Absorbent, Keeps Baby Dry And Comfortable, Pediatrician Recommended Skin Safe Disposable Ba",
    "brand": "Pampers",
    "line": "Swaddlers",
    "sizes": [
-    "5"
+    "6"
    ],
-   "count_min": 88,
-   "count_max": 88,
-   "price": 39.97,
+   "count_min": 120,
+   "count_max": 120,
+   "price": 54.94,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
-   "cents_min": 45.4,
-   "cents_max": 45.4,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "ad15f38b05",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Zzz Overnight Diapers, Size 5 (20-37 Lbs), 88 Count, Nighttime Protection Disposable Baby Diaper",
-   "brand": "Pampers",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": 88,
-   "count_max": 88,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 45.4,
-   "cents_max": 45.4,
+   "cents_min": 45.8,
+   "cents_max": 45.8,
    "flags": [],
    "pictured": null
   },
@@ -2712,30 +2784,27 @@
    "pictured": null
   },
   {
-   "id": "82ed76db40",
+   "id": "8c11640b8c",
    "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Huggies Little Movers HuggFit 360° Diapers",
-   "brand": "Huggies",
-   "line": "Little Movers",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 6, 76 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
+   "brand": "Pampers",
+   "line": "Cruisers",
    "sizes": [
-    "3"
+    "6"
    ],
    "count_min": 76,
    "count_max": 76,
-   "price": 34.99,
-   "original_price": null,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
    "cents_min": 46.0,
    "cents_max": 46.0,
    "flags": [],
-   "pictured": {
-    "size": "3",
-    "count": 76
-   }
+   "pictured": null
   },
   {
    "id": "d53934fab2",
@@ -3018,6 +3087,29 @@
    "pictured": null
   },
   {
+   "id": "dbfb5051af",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 56,
+   "count_max": 56,
+   "price": 26.99,
+   "original_price": 35.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 48.2,
+   "cents_max": 48.2,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "9ef60f4eec",
    "source": "online",
    "store_id": "walmart",
@@ -3041,20 +3133,20 @@
    "pictured": null
   },
   {
-   "id": "8692f2ed5d",
+   "id": "1f53a73bae",
    "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Diapers - Size 2 - 74's",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Zzz Overnight Diapers, Size 6 (23-44 Lbs), 72 Count, Nighttime Protection Disposable Baby Diaper",
    "brand": "Pampers",
-   "line": "Amore",
+   "line": null,
    "sizes": [
-    "2"
+    "6"
    ],
-   "count_min": 74,
-   "count_max": 74,
-   "price": 35.99,
-   "original_price": null,
+   "count_min": 72,
+   "count_max": 72,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -3179,29 +3271,6 @@
    "pictured": null
   },
   {
-   "id": "cdca46bf05",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size 6 (35+ Lbs), 80 Count, Ultra Absorbent Disposable Infant Diaper 6",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 80,
-   "count_max": 80,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 50.0,
-   "cents_max": 50.0,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "8cf9729f23",
    "source": "online",
    "store_id": "walmart",
@@ -3221,29 +3290,6 @@
    "valid_to": "",
    "cents_min": 50.0,
    "cents_max": 50.0,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "69e5c2d7e3",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size S8 (26-50 Lbs), 88 Count, Absorbent, Keeps Baby Dry And Comfortable, Pediatrician Recommended Skin Safe Disposable Bab",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "8"
-   ],
-   "count_min": 88,
-   "count_max": 88,
-   "price": 44.94,
-   "original_price": 54.94,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 51.1,
-   "cents_max": 51.1,
    "flags": [],
    "pictured": null
   },
@@ -3456,25 +3502,48 @@
    "pictured": null
   },
   {
-   "id": "24e7d588be",
+   "id": "c30426c5b0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
-   "name": "Pampers Diapers - Cruisers 360° - Size 6, 76 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
+   "name": "Pampers Diapers - Cruisers 360° - Size 7, 66 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
    "brand": "Pampers",
    "line": "Cruisers",
    "sizes": [
-    "6"
+    "7"
    ],
-   "count_min": 76,
-   "count_max": 76,
-   "price": 39.97,
-   "original_price": null,
+   "count_min": 66,
+   "count_max": 66,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
-   "cents_min": 52.6,
-   "cents_max": 52.6,
+   "cents_min": 53.0,
+   "cents_max": 53.0,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "0d270d52c3",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Diapers, Size 7 (41+ Lbs), 66 Count, Ultra Absorbent Disposable Infant Diaper",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "7"
+   ],
+   "count_min": 66,
+   "count_max": 66,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 53.0,
+   "cents_max": 53.0,
    "flags": [],
    "pictured": null
   },
@@ -3689,6 +3758,29 @@
    "pictured": null
   },
   {
+   "id": "ec2abca5a0",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "7"
+   ],
+   "count_min": 42,
+   "count_max": 42,
+   "price": 22.99,
+   "original_price": 34.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 54.7,
+   "cents_max": 54.7,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "2d26071bf6",
    "source": "online",
    "store_id": "london-drugs",
@@ -3712,6 +3804,29 @@
    "pictured": null
   },
   {
+   "id": "8417ff7724",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Active Baby Diapers, Size 7, 100 Count White & Blue",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "7"
+   ],
+   "count_min": 100,
+   "count_max": 100,
+   "price": 54.94,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 54.9,
+   "cents_max": 54.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "827bbba544",
    "source": "online",
    "store_id": "well-ca",
@@ -3726,29 +3841,6 @@
    "count_max": 30,
    "price": 16.64,
    "original_price": 18.49,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 55.5,
-   "cents_max": 55.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "f28cb4c148",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Zzz Overnight Diapers, Size 6 (23-44 Lbs), 72 Count, Nighttime Protection Disposable Baby Diaper",
-   "brand": "Pampers",
-   "line": null,
-   "sizes": [
-    "6"
-   ],
-   "count_min": 72,
-   "count_max": 72,
-   "price": 39.97,
-   "original_price": null,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -3827,7 +3919,7 @@
    "pictured": null
   },
   {
-   "id": "3d65851936",
+   "id": "ed75f9c54e",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -3835,12 +3927,12 @@
    "brand": "Pampers",
    "line": "Cruisers",
    "sizes": [
-    "4"
+    "6"
    ],
-   "count_min": 64,
-   "count_max": 64,
-   "price": 35.99,
-   "original_price": null,
+   "count_min": 48,
+   "count_max": 48,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -3966,6 +4058,32 @@
    "cents_max": 57.3,
    "flags": [],
    "pictured": null
+  },
+  {
+   "id": "50d5a944f1",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Swaddlers 360° - Size 7, Up To 100% Leakproof Comfy Dry Fit, Ez Off Tabs Designed For Easy Changes, Pull On Diaper Multi",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "7"
+   ],
+   "count_min": 60,
+   "count_max": 60,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 58.3,
+   "cents_max": 58.3,
+   "flags": [],
+   "pictured": {
+    "size": "7",
+    "count": 60
+   }
   },
   {
    "id": "d4a51b652b",
@@ -4132,48 +4250,25 @@
    "pictured": null
   },
   {
-   "id": "63ea928766",
+   "id": "20b2744d2a",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
-   "name": "Pampers Diapers - Cruisers 360° - Size 7, 66 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "7"
-   ],
-   "count_min": 66,
-   "count_max": 66,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 60.6,
-   "cents_max": 60.6,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "64641f8980",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size 7 (41+ Lbs), 66 Count, Ultra Absorbent Disposable Infant Diaper",
+   "name": "Pampers Swaddlers Diapers, Size S8 (26-50 Lbs), 58 Count, Absorbent, Keeps Baby Dry And Comfortable, Pediatrician Recommended Skin Safe Disposable Bab",
    "brand": "Pampers",
    "line": "Swaddlers",
    "sizes": [
-    "7"
+    "8"
    ],
-   "count_min": 66,
-   "count_max": 66,
-   "price": 39.97,
-   "original_price": null,
+   "count_min": 58,
+   "count_max": 58,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
-   "cents_min": 60.6,
-   "cents_max": 60.6,
+   "cents_min": 60.3,
+   "cents_max": 60.3,
    "flags": [],
    "pictured": null
   },
@@ -4365,6 +4460,29 @@
    "pictured": null
   },
   {
+   "id": "eb3fe0c7d6",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Diapers, Size S8 (26-50 Lbs), 88 Count, Absorbent, Keeps Baby Dry And Comfortable, Pediatrician Recommended Skin Safe Disposable Bab",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "8"
+   ],
+   "count_min": 88,
+   "count_max": 88,
+   "price": 54.94,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 62.4,
+   "cents_max": 62.4,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "052d501826",
    "source": "online",
    "store_id": "well-ca",
@@ -4457,29 +4575,6 @@
    "pictured": null
   },
   {
-   "id": "588ea47c49",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Cruisers 360° Diapers",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 56,
-   "count_max": 56,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 64.3,
-   "cents_max": 64.3,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "6df5453c87",
    "source": "online",
    "store_id": "walmart",
@@ -4547,32 +4642,6 @@
    "cents_max": 66.6,
    "flags": [],
    "pictured": null
-  },
-  {
-   "id": "15c24e899a",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Diapers - Swaddlers 360° - Size 7, Up To 100% Leakproof Comfy Dry Fit, Ez Off Tabs Designed For Easy Changes, Pull On Diaper Multi",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "7"
-   ],
-   "count_min": 60,
-   "count_max": 60,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 66.6,
-   "cents_max": 66.6,
-   "flags": [],
-   "pictured": {
-    "size": "7",
-    "count": 60
-   }
   },
   {
    "id": "a613012ffc",
@@ -4736,29 +4805,6 @@
    "pictured": null
   },
   {
-   "id": "cc9808406b",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size S8 (26-50 Lbs), 58 Count, Absorbent, Keeps Baby Dry And Comfortable, Pediatrician Recommended Skin Safe Disposable Bab",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "8"
-   ],
-   "count_min": 58,
-   "count_max": 58,
-   "price": 39.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 68.9,
-   "cents_max": 68.9,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "abb592d4ba",
    "source": "online",
    "store_id": "walmart",
@@ -4893,29 +4939,6 @@
    "valid_to": "",
    "cents_min": 74.9,
    "cents_max": 74.9,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "f129b0bd5f",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Cruisers 360° Diapers",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 48,
-   "count_max": 48,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 75.0,
-   "cents_max": 75.0,
    "flags": [],
    "pictured": null
   },
@@ -5077,29 +5100,6 @@
    "valid_to": "",
    "cents_min": 80.9,
    "cents_max": 80.9,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "35594e4d71",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Huggies Little Movers Diapers",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "7"
-   ],
-   "count_min": 42,
-   "count_max": 42,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 83.3,
-   "cents_max": 83.3,
    "flags": [],
    "pictured": null
   },
@@ -5692,6 +5692,81 @@
    }
   },
   {
+   "id": "a6a6afb0a6",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers HuggFit 360° Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": null,
+   "count_max": null,
+   "price": 22.99,
+   "original_price": 34.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear"
+   ],
+   "pictured": null
+  },
+  {
+   "id": "b1b9918f5b",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers HuggFit 360° Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": null,
+   "count_max": null,
+   "price": 22.99,
+   "original_price": 34.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear"
+   ],
+   "pictured": null
+  },
+  {
+   "id": "03726d67ef",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers HuggFit 360° Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": null,
+   "count_max": null,
+   "price": 22.99,
+   "original_price": 34.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear"
+   ],
+   "pictured": null
+  },
+  {
    "id": "e67d4b1425",
    "source": "online",
    "store_id": "walmart",
@@ -5714,33 +5789,6 @@
     "size unclear"
    ],
    "pictured": null
-  },
-  {
-   "id": "2ec668093c",
-   "source": "flyer",
-   "store_id": "jean-coutu",
-   "merchant": "Jean Coutu",
-   "name": "HUGGIES Selected diapers",
-   "brand": "Huggies",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 24.99,
-   "original_price": 32.99,
-   "sale_story": "",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-25",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ],
-   "pictured": {
-    "size": "N",
-    "count": 84
-   }
   },
   {
    "id": "43b04860de",
@@ -6030,82 +6078,7 @@
    "pictured": null
   },
   {
-   "id": "0902754489",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Huggies Little Movers HuggFit 360° Diapers",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "4"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ],
-   "pictured": null
-  },
-  {
-   "id": "da4b0adcb4",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Huggies Little Movers HuggFit 360° Diapers",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "5"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ],
-   "pictured": null
-  },
-  {
-   "id": "2f0e9d9f60",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Huggies Little Movers HuggFit 360° Diapers",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "6"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ],
-   "pictured": null
-  },
-  {
-   "id": "25e144a736",
+   "id": "efebc4e90e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -6117,8 +6090,8 @@
    ],
    "count_min": null,
    "count_max": null,
-   "price": 39.97,
-   "original_price": null,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -6130,7 +6103,7 @@
    "pictured": null
   },
   {
-   "id": "e303e830c2",
+   "id": "f0e27c09d5",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -6142,8 +6115,8 @@
    ],
    "count_min": null,
    "count_max": null,
-   "price": 39.97,
-   "original_price": null,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -6155,7 +6128,7 @@
    "pictured": null
   },
   {
-   "id": "b9a9c4dd89",
+   "id": "c6b67f8f0d",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -6167,8 +6140,8 @@
    ],
    "count_min": null,
    "count_max": null,
-   "price": 39.97,
-   "original_price": null,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -6180,7 +6153,7 @@
    "pictured": null
   },
   {
-   "id": "b565a7225c",
+   "id": "77bdaca1cb",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -6192,8 +6165,8 @@
    ],
    "count_min": null,
    "count_max": null,
-   "price": 39.97,
-   "original_price": null,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -6205,7 +6178,7 @@
    "pictured": null
   },
   {
-   "id": "01513df49c",
+   "id": "7f7e66faf0",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -6217,8 +6190,8 @@
    ],
    "count_min": null,
    "count_max": null,
-   "price": 39.97,
-   "original_price": null,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -6230,7 +6203,7 @@
    "pictured": null
   },
   {
-   "id": "a369c46455",
+   "id": "a2926f0732",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -6242,8 +6215,8 @@
    ],
    "count_min": null,
    "count_max": null,
-   "price": 39.97,
-   "original_price": null,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -6255,7 +6228,7 @@
    "pictured": null
   },
   {
-   "id": "4033831641",
+   "id": "3edcfa242e",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -6267,8 +6240,8 @@
    ],
    "count_min": null,
    "count_max": null,
-   "price": 39.97,
-   "original_price": null,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -6280,7 +6253,7 @@
    "pictured": null
   },
   {
-   "id": "8b5ed33a41",
+   "id": "9d22b05e04",
    "source": "online",
    "store_id": "walmart",
    "merchant": "Walmart",
@@ -6292,8 +6265,8 @@
    ],
    "count_min": null,
    "count_max": null,
-   "price": 39.97,
-   "original_price": null,
+   "price": 34.97,
+   "original_price": 39.97,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -6303,60 +6276,6 @@
     "count unclear"
    ],
    "pictured": null
-  },
-  {
-   "id": "a00427b9b5",
-   "source": "flyer",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Cruisers 360° diapers",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 44.94,
-   "original_price": 54.94,
-   "sale_story": "Rollback",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-25",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ],
-   "pictured": {
-    "size": "5",
-    "count": 132
-   }
-  },
-  {
-   "id": "6dc689a573",
-   "source": "flyer",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers value pack Swaddlers or Cruisers 360° diapers",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 44.94,
-   "original_price": 54.94,
-   "sale_story": "Rollback",
-   "valid_from": "2026-12-17",
-   "valid_to": "2026-12-25",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ],
-   "pictured": {
-    "size": "3",
-    "count": 192
-   }
   }
  ]
 }
