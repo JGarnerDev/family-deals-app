@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T11:44:08-05:00",
+ "updated_at": "2026-12-26T10:49:26-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -476,6 +476,29 @@
    "count_min": 198,
    "count_max": 198,
    "price": 51.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 26.2,
+   "cents_max": 26.2,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "97432762cc",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Rascals Premium Absorbent Baby Diapers, Size 5, Mega Carton, 160 Count Multi-Color",
+   "brand": "Rascals",
+   "line": null,
+   "sizes": [
+    "5"
+   ],
+   "count_min": 160,
+   "count_max": 160,
+   "price": 41.88,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -1372,6 +1395,29 @@
    "pictured": null
   },
   {
+   "id": "2ede21b97b",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Rascals Premium Absorbent Baby Diapers, Size 7, Mega Carton, 120 Count Multi-Color",
+   "brand": "Rascals",
+   "line": null,
+   "sizes": [
+    "7"
+   ],
+   "count_min": 120,
+   "count_max": 120,
+   "price": 41.88,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 34.9,
+   "cents_max": 34.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "f3ec930722",
    "source": "online",
    "store_id": "walmart",
@@ -1501,6 +1547,29 @@
    "count_max": 76,
    "price": 26.98,
    "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 35.5,
+   "cents_max": 35.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "e6b107e533",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers AMORE Disposable Diapers - New Born - 76's",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "N"
+   ],
+   "count_min": 76,
+   "count_max": 76,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -1930,29 +1999,6 @@
    "pictured": null
   },
   {
-   "id": "c76a699029",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Zzz Overnight Diapers, Size 5 (20-37 Lbs), 88 Count, Nighttime Protection Disposable Baby Diaper",
-   "brand": "Pampers",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": 88,
-   "count_max": 88,
-   "price": 34.97,
-   "original_price": 39.97,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 39.7,
-   "cents_max": 39.7,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "96892742e2",
    "source": "online",
    "store_id": "walmart",
@@ -1989,6 +2035,29 @@
    "count_min": 186,
    "count_max": 186,
    "price": 73.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 39.8,
+   "cents_max": 39.8,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "b1b18c1450",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Rascals Premium Absorbent Baby Diapers, Size 5, Small Carton, 50 Count Multi-Color",
+   "brand": "Rascals",
+   "line": null,
+   "sizes": [
+    "5"
+   ],
+   "count_min": 50,
+   "count_max": 50,
+   "price": 19.88,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -2485,6 +2554,29 @@
    "pictured": null
   },
   {
+   "id": "a23dce1272",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers - Size 3 - 78's",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 78,
+   "count_max": 78,
+   "price": 33.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 43.6,
+   "cents_max": 43.6,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "1b6190939d",
    "source": "online",
    "store_id": "walmart",
@@ -2867,6 +2959,29 @@
    "count_max": 58,
    "price": 26.98,
    "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 46.5,
+   "cents_max": 46.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "5cd50d8c7c",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers AMORE Diapers - Size 4 - 58's",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 58,
+   "count_max": 58,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -5058,6 +5173,29 @@
    "pictured": null
   },
   {
+   "id": "46dcbfcd1e",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers - Size 7 - 44's",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "7"
+   ],
+   "count_min": 44,
+   "count_max": 44,
+   "price": 33.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 77.3,
+   "cents_max": 77.3,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "cb3b329ea2",
    "source": "online",
    "store_id": "walmart",
@@ -5353,6 +5491,29 @@
    "valid_to": "",
    "cents_min": 95.6,
    "cents_max": 95.6,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "452172fbd5",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers - Size 6 - 17's",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 17,
+   "count_max": 17,
+   "price": 16.49,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 97.0,
+   "cents_max": 97.0,
    "flags": [],
    "pictured": null
   },
@@ -5692,7 +5853,7 @@
    }
   },
   {
-   "id": "a6a6afb0a6",
+   "id": "03726d67ef",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -5700,7 +5861,7 @@
    "brand": "Huggies",
    "line": "Little Movers",
    "sizes": [
-    "6"
+    "5"
    ],
    "count_min": null,
    "count_max": null,
@@ -5742,7 +5903,7 @@
    "pictured": null
   },
   {
-   "id": "03726d67ef",
+   "id": "a6a6afb0a6",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -5750,7 +5911,7 @@
    "brand": "Huggies",
    "line": "Little Movers",
    "sizes": [
-    "5"
+    "6"
    ],
    "count_min": null,
    "count_max": null,
