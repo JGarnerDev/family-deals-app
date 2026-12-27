@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T10:49:26-05:00",
+ "updated_at": "2026-12-27T11:25:44-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -486,29 +486,6 @@
    "pictured": null
   },
   {
-   "id": "97432762cc",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 5, Mega Carton, 160 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": 160,
-   "count_max": 160,
-   "price": 41.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 26.2,
-   "cents_max": 26.2,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "91b35a4b77",
    "source": "online",
    "store_id": "walmart",
@@ -574,29 +551,6 @@
    "valid_to": "2026-12-31",
    "cents_min": 27.4,
    "cents_max": 27.4,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "0729799c50",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Snug & Dry Baby Diapers, Size 5 (25-37 Lbs), 162 Count White",
-   "brand": "Huggies",
-   "line": "Snug & Dry",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 162,
-   "count_max": 162,
-   "price": 44.94,
-   "original_price": 49.94,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 27.7,
-   "cents_max": 27.7,
    "flags": [],
    "pictured": null
   },
@@ -715,29 +669,6 @@
    "valid_to": "",
    "cents_min": 28.4,
    "cents_max": 28.4,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "72fb8bb55c",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Swaddlers Diapers, Size 2, 192 Count White & Blue",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "2"
-   ],
-   "count_min": 192,
-   "count_max": 192,
-   "price": 54.94,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 28.6,
-   "cents_max": 28.6,
    "flags": [],
    "pictured": null
   },
@@ -1395,29 +1326,6 @@
    "pictured": null
   },
   {
-   "id": "2ede21b97b",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 7, Mega Carton, 120 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "7"
-   ],
-   "count_min": 120,
-   "count_max": 120,
-   "price": 41.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 34.9,
-   "cents_max": 34.9,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "f3ec930722",
    "source": "online",
    "store_id": "walmart",
@@ -2045,29 +1953,6 @@
    "pictured": null
   },
   {
-   "id": "b1b18c1450",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Absorbent Baby Diapers, Size 5, Small Carton, 50 Count Multi-Color",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": 50,
-   "count_max": 50,
-   "price": 19.88,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 39.8,
-   "cents_max": 39.8,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "e1df659ffc",
    "source": "online",
    "store_id": "walmart",
@@ -2550,29 +2435,6 @@
    "valid_to": "",
    "cents_min": 43.2,
    "cents_max": 43.2,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "a23dce1272",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Cruisers 360° Diapers - Size 3 - 78's",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "3"
-   ],
-   "count_min": 78,
-   "count_max": 78,
-   "price": 33.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 43.6,
-   "cents_max": 43.6,
    "flags": [],
    "pictured": null
   },
@@ -3409,6 +3271,29 @@
    "pictured": null
   },
   {
+   "id": "e85c303d68",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 6, 108 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Ea",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 108,
+   "count_max": 108,
+   "price": 54.94,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 50.9,
+   "cents_max": 50.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "387241b9ec",
    "source": "online",
    "store_id": "well-ca",
@@ -4201,29 +4086,6 @@
    }
   },
   {
-   "id": "d4a51b652b",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "New Pampers Amore, Size 4, Lbs (15-34 Lbs), 58 Count, Our Best Diaper White",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 58,
-   "count_max": 58,
-   "price": 33.98,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 58.6,
-   "cents_max": 58.6,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "6c3a87bc4a",
    "source": "online",
    "store_id": "walmart",
@@ -4966,6 +4828,29 @@
    "pictured": null
   },
   {
+   "id": "6ccd3cc17a",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "New Pampers Amore, Size 5, Lbs (20-37 Lbs), 48 Count, Our Best Diaper White",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 48,
+   "count_max": 48,
+   "price": 33.98,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 70.8,
+   "cents_max": 70.8,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "b59280f340",
    "source": "online",
    "store_id": "walmart",
@@ -5031,6 +4916,29 @@
    "valid_to": "",
    "cents_min": 73.3,
    "cents_max": 73.3,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "91f98e361a",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 8, 74 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "8"
+   ],
+   "count_min": 74,
+   "count_max": 74,
+   "price": 54.94,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 74.2,
+   "cents_max": 74.2,
    "flags": [],
    "pictured": null
   },
@@ -5173,29 +5081,6 @@
    "pictured": null
   },
   {
-   "id": "46dcbfcd1e",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Cruisers 360° Diapers - Size 7 - 44's",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "7"
-   ],
-   "count_min": 44,
-   "count_max": 44,
-   "price": 33.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 77.3,
-   "cents_max": 77.3,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "cb3b329ea2",
    "source": "online",
    "store_id": "walmart",
@@ -5307,6 +5192,29 @@
    "valid_to": "",
    "cents_min": 87.9,
    "cents_max": 87.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "8f1f36fc24",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers - Size 8 - 38's",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "8"
+   ],
+   "count_min": 38,
+   "count_max": 38,
+   "price": 33.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 89.4,
+   "cents_max": 89.4,
    "flags": [],
    "pictured": null
   },
@@ -5491,29 +5399,6 @@
    "valid_to": "",
    "cents_min": 95.6,
    "cents_max": 95.6,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "452172fbd5",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Cruisers 360° Diapers - Size 6 - 17's",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 17,
-   "count_max": 17,
-   "price": 16.49,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 97.0,
-   "cents_max": 97.0,
    "flags": [],
    "pictured": null
   },
@@ -5853,7 +5738,7 @@
    }
   },
   {
-   "id": "03726d67ef",
+   "id": "a6a6afb0a6",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -5861,7 +5746,7 @@
    "brand": "Huggies",
    "line": "Little Movers",
    "sizes": [
-    "5"
+    "6"
    ],
    "count_min": null,
    "count_max": null,
@@ -5903,7 +5788,7 @@
    "pictured": null
   },
   {
-   "id": "a6a6afb0a6",
+   "id": "03726d67ef",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -5911,7 +5796,7 @@
    "brand": "Huggies",
    "line": "Little Movers",
    "sizes": [
-    "6"
+    "5"
    ],
    "count_min": null,
    "count_max": null,
