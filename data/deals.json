@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T12:28:59-05:00",
+ "updated_at": "2026-12-30T12:13:16-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -394,6 +394,29 @@
    "pictured": null
   },
   {
+   "id": "d15e3fd896",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Snug & Dry Baby Diapers, Size 4 (20-32 Lbs), 180 Count White",
+   "brand": "Huggies",
+   "line": "Snug & Dry",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 180,
+   "count_max": 180,
+   "price": 44.94,
+   "original_price": 49.94,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 25.0,
+   "cents_max": 25.0,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "754fe71dfb",
    "source": "online",
    "store_id": "walmart",
@@ -551,6 +574,29 @@
    "valid_to": "2026-12-31",
    "cents_min": 27.4,
    "cents_max": 27.4,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "503e9f9bd7",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Diapers, Size 2, 192 Count White & Blue",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 192,
+   "count_max": 192,
+   "price": 52.94,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 27.6,
+   "cents_max": 27.6,
    "flags": [],
    "pictured": null
   },
@@ -851,6 +897,29 @@
    "count_max": 116,
    "price": 34.97,
    "original_price": 39.97,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 30.1,
+   "cents_max": 30.1,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "38381cdac7",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Swaddlers Diapers, Size 4 (22-37 Lbs), 176 Count, Ultra Absorbent Disposable Infant Diaper White & Blue",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 176,
+   "count_max": 176,
+   "price": 52.94,
+   "original_price": null,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -1349,29 +1418,6 @@
    "pictured": null
   },
   {
-   "id": "d7297f61e9",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers, Econo Pack, Size 4 (22-37 Lbs), 150 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 150,
-   "count_max": 150,
-   "price": 51.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 34.6,
-   "cents_max": 34.6,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "cffca2de0a",
    "source": "flyer",
    "store_id": "familiprix",
@@ -1697,6 +1743,29 @@
    "pictured": null
   },
   {
+   "id": "4808f04f02",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Huggfit 360° Baby Diapers With 360° Waistband, Size 6 (35+ Lbs), 116 Count Red",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 116,
+   "count_max": 116,
+   "price": 41.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 36.2,
+   "cents_max": 36.2,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "f95deb2f46",
    "source": "online",
    "store_id": "walmart",
@@ -1880,29 +1949,6 @@
    "valid_to": "",
    "cents_min": 38.4,
    "cents_max": 38.4,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "af4a6823c6",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Baby Diapers, Econo Pack, Size 5 (27+ Lbs), 132 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 132,
-   "count_max": 132,
-   "price": 51.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 39.4,
-   "cents_max": 39.4,
    "flags": [],
    "pictured": null
   },
@@ -2278,6 +2324,29 @@
    "pictured": null
   },
   {
+   "id": "a313f4b0c5",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers, Giga Pack, Size 4 (22-37 Lbs), 66 Ct Red",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 66,
+   "count_max": 66,
+   "price": 26.98,
+   "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 40.9,
+   "cents_max": 40.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "3417010027",
    "source": "online",
    "store_id": "walmart",
@@ -2532,7 +2601,7 @@
    "pictured": null
   },
   {
-   "id": "26062993ad",
+   "id": "4cf6bf1f45",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -2540,7 +2609,7 @@
    "brand": "Pampers",
    "line": "Swaddlers",
    "sizes": [
-    "N"
+    "2"
    ],
    "count_min": 84,
    "count_max": 84,
@@ -2555,7 +2624,7 @@
    "pictured": null
   },
   {
-   "id": "4cf6bf1f45",
+   "id": "26062993ad",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -2563,7 +2632,7 @@
    "brand": "Pampers",
    "line": "Swaddlers",
    "sizes": [
-    "2"
+    "N"
    ],
    "count_min": 84,
    "count_max": 84,
@@ -2827,29 +2896,6 @@
    "valid_to": "",
    "cents_min": 44.1,
    "cents_max": 44.1,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "8c4f2566c4",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Diapers, Winter Cocomelon Print, Size 5, 18 Count Multicolour",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": 18,
-   "count_max": 18,
-   "price": 8.0,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 44.4,
-   "cents_max": 44.4,
    "flags": [],
    "pictured": null
   },
@@ -3432,6 +3478,29 @@
    "pictured": null
   },
   {
+   "id": "8b78ace523",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "New Pampers Amore, Size 4, Lbs (15-34 Lbs), 150 Count, Our Best Diaper",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 150,
+   "count_max": 150,
+   "price": 73.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 49.3,
+   "cents_max": 49.3,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "0b5e23ce51",
    "source": "online",
    "store_id": "walmart",
@@ -3491,6 +3560,29 @@
    "count_min": 104,
    "count_max": 104,
    "price": 51.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 50.0,
+   "cents_max": 50.0,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "8cf9729f23",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Rascals Premium Diapers, Winter Cocomelon Print, Size 6, 16 Count Multicolour",
+   "brand": "Rascals",
+   "line": null,
+   "sizes": [
+    "6"
+   ],
+   "count_min": 16,
+   "count_max": 16,
+   "price": 8.0,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -4289,29 +4381,6 @@
    "pictured": null
   },
   {
-   "id": "f948fba1f8",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Diapers - Cruisers 360° - Size 7, 92 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "7"
-   ],
-   "count_min": 92,
-   "count_max": 92,
-   "price": 52.94,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 57.5,
-   "cents_max": 57.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "3a16b70dbf",
    "source": "online",
    "store_id": "well-ca",
@@ -4498,29 +4567,6 @@
    "valid_to": "",
    "cents_min": 59.2,
    "cents_max": 59.2,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "c9e98f7430",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Huggfit 360° Baby Diapers With 360° Waistband, Size 7 (41+ Lbs), 70 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "7"
-   ],
-   "count_min": 70,
-   "count_max": 70,
-   "price": 41.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 60.0,
-   "cents_max": 60.0,
    "flags": [],
    "pictured": null
   },
@@ -5218,6 +5264,29 @@
    "pictured": null
   },
   {
+   "id": "3a5f660420",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 8, 74 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "8"
+   ],
+   "count_min": 74,
+   "count_max": 74,
+   "price": 52.94,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 71.5,
+   "cents_max": 71.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "33ee3ab6c9",
    "source": "online",
    "store_id": "well-ca",
@@ -5379,29 +5448,6 @@
    "pictured": null
   },
   {
-   "id": "7319fde010",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Cruisers 360° Diapers - Size 4 - 21's",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 21,
-   "count_max": 21,
-   "price": 16.49,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 78.5,
-   "cents_max": 78.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "d8ad86dfdf",
    "source": "online",
    "store_id": "well-ca",
@@ -5513,29 +5559,6 @@
    "valid_to": "",
    "cents_min": 84.9,
    "cents_max": 84.9,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "f361049f99",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Cruisers 360° Diapers - Size 5 - 19's",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 19,
-   "count_max": 19,
-   "price": 16.49,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 86.8,
-   "cents_max": 86.8,
    "flags": [],
    "pictured": null
   },
@@ -5959,10 +5982,7 @@
     "count unclear",
     "size unclear"
    ],
-   "pictured": {
-    "size": "4",
-    "count": 30
-   }
+   "pictured": null
   },
   {
    "id": "599a12f5ec",
@@ -6017,7 +6037,10 @@
     "count unclear",
     "size unclear"
    ],
-   "pictured": null
+   "pictured": {
+    "size": "3",
+    "count": 26
+   }
   },
   {
    "id": "f6817f5539",
@@ -6069,12 +6092,12 @@
     "size unclear"
    ],
    "pictured": {
-    "size": "4",
-    "count": 56
+    "size": "3",
+    "count": 64
    }
   },
   {
-   "id": "03726d67ef",
+   "id": "b1b9918f5b",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -6082,7 +6105,7 @@
    "brand": "Huggies",
    "line": "Little Movers",
    "sizes": [
-    "5"
+    "4"
    ],
    "count_min": null,
    "count_max": null,
@@ -6099,7 +6122,7 @@
    "pictured": null
   },
   {
-   "id": "b1b9918f5b",
+   "id": "03726d67ef",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -6107,7 +6130,7 @@
    "brand": "Huggies",
    "line": "Little Movers",
    "sizes": [
-    "4"
+    "5"
    ],
    "count_min": null,
    "count_max": null,
@@ -6405,7 +6428,10 @@
     "size unclear",
     "unknown store"
    ],
-   "pictured": null
+   "pictured": {
+    "size": "5",
+    "count": 84
+   }
   },
   {
    "id": "f75deb5270",
@@ -6531,6 +6557,57 @@
     "count unclear"
    ],
    "pictured": null
+  },
+  {
+   "id": "6478e71e00",
+   "source": "flyer",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Boîte super économe de couches Pampers",
+   "brand": "Pampers",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "Rollback",
+   "valid_from": "2026-12-31",
+   "valid_to": "2027-01-07",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ],
+   "pictured": null
+  },
+  {
+   "id": "614a6acd6d",
+   "source": "flyer",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Boîte super économique de couches Pampers",
+   "brand": "Pampers",
+   "line": null,
+   "sizes": [],
+   "count_min": null,
+   "count_max": null,
+   "price": 34.97,
+   "original_price": 39.97,
+   "sale_story": "Rollback",
+   "valid_from": "2026-12-31",
+   "valid_to": "2027-01-07",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear",
+    "size unclear"
+   ],
+   "pictured": {
+    "size": "3",
+    "count": 132
+   }
   },
   {
    "id": "efebc4e90e",
