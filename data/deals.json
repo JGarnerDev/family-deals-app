@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T12:25:03-05:00",
+ "updated_at": "2026-12-31T17:28:46-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -2736,6 +2736,29 @@
    "pictured": null
   },
   {
+   "id": "8c4f2566c4",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Rascals Premium Diapers, Winter Cocomelon Print, Size 5, 18 Count Multicolour",
+   "brand": "Rascals",
+   "line": null,
+   "sizes": [
+    "5"
+   ],
+   "count_min": 18,
+   "count_max": 18,
+   "price": 8.0,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 44.4,
+   "cents_max": 44.4,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "dbb2f18858",
    "source": "online",
    "store_id": "walmart",
@@ -5356,6 +5379,29 @@
    "pictured": null
   },
   {
+   "id": "7319fde010",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers - Size 4 - 21's",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 21,
+   "count_max": 21,
+   "price": 16.49,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 78.5,
+   "cents_max": 78.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "d8ad86dfdf",
    "source": "online",
    "store_id": "well-ca",
@@ -5490,29 +5536,6 @@
    "valid_to": "",
    "cents_min": 84.9,
    "cents_max": 84.9,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "a261554fcb",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Disposable Diapers - Size 6 - 42's",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 42,
-   "count_max": 42,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 85.7,
-   "cents_max": 85.7,
    "flags": [],
    "pictured": null
   },
@@ -6141,7 +6164,10 @@
     "size unclear",
     "unknown store"
    ],
-   "pictured": null
+   "pictured": {
+    "size": "5",
+    "count": 84
+   }
   },
   {
    "id": "f75deb5270",
@@ -6520,6 +6546,31 @@
    "pictured": null
   },
   {
+   "id": "2f0e9d9f60",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers HuggFit 360° Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": null,
+   "count_max": null,
+   "price": 34.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear"
+   ],
+   "pictured": null
+  },
+  {
    "id": "0902754489",
    "source": "online",
    "store_id": "london-drugs",
@@ -6554,31 +6605,6 @@
    "line": "Little Movers",
    "sizes": [
     "5"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ],
-   "pictured": null
-  },
-  {
-   "id": "2f0e9d9f60",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Huggies Little Movers HuggFit 360° Diapers",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "6"
    ],
    "count_min": null,
    "count_max": null,
