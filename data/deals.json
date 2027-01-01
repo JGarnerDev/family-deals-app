@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T17:28:46-05:00",
+ "updated_at": "2027-01-01T12:38:26-05:00",
  "stores": {
   "amazon": {
    "name": "Amazon.ca",
@@ -256,6 +256,29 @@
    "pictured": null
   },
   {
+   "id": "edad24a84c",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Baby Dry Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Baby-Dry",
+   "sizes": [
+    "1"
+   ],
+   "count_min": 120,
+   "count_max": 120,
+   "price": 26.99,
+   "original_price": 34.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 22.5,
+   "cents_max": 22.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "c723cf79d0",
    "source": "online",
    "store_id": "walmart",
@@ -302,25 +325,25 @@
    "pictured": null
   },
   {
-   "id": "ffdb341db0",
+   "id": "78fcd1fd74",
    "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Snug & Dry Baby Diapers, Size 2 (12-18 Lbs), 116 Count Light Blue",
-   "brand": "Huggies",
-   "line": "Snug & Dry",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Baby Dry Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Baby-Dry",
    "sizes": [
     "2"
    ],
-   "count_min": 116,
-   "count_max": 116,
-   "price": 26.98,
-   "original_price": 32.98,
+   "count_min": 112,
+   "count_max": 112,
+   "price": 26.99,
+   "original_price": 34.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
-   "cents_min": 23.3,
-   "cents_max": 23.3,
+   "cents_min": 24.1,
+   "cents_max": 24.1,
    "flags": [],
    "pictured": null
   },
@@ -385,29 +408,6 @@
    "count_max": 168,
    "price": 41.97,
    "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 25.0,
-   "cents_max": 25.0,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "d15e3fd896",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Snug & Dry Baby Diapers, Size 4 (20-32 Lbs), 180 Count White",
-   "brand": "Huggies",
-   "line": "Snug & Dry",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 180,
-   "count_max": 180,
-   "price": 44.94,
-   "original_price": 49.94,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -601,29 +601,6 @@
    "pictured": null
   },
   {
-   "id": "0729799c50",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Snug & Dry Baby Diapers, Size 5 (25-37 Lbs), 162 Count White",
-   "brand": "Huggies",
-   "line": "Snug & Dry",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 162,
-   "count_max": 162,
-   "price": 44.94,
-   "original_price": 49.94,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 27.7,
-   "cents_max": 27.7,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "dbde077971",
    "source": "online",
    "store_id": "walmart",
@@ -684,6 +661,29 @@
    "count_max": 96,
    "price": 26.98,
    "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 28.1,
+   "cents_max": 28.1,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "68d0195f02",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "1"
+   ],
+   "count_min": 96,
+   "count_max": 96,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -811,29 +811,6 @@
    "pictured": null
   },
   {
-   "id": "5311603dec",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Baby Dry Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Baby-Dry",
-   "sizes": [
-    "1"
-   ],
-   "count_min": 120,
-   "count_max": 120,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 29.2,
-   "cents_max": 29.2,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "f548c94199",
    "source": "online",
    "store_id": "walmart",
@@ -848,6 +825,29 @@
    "count_max": 92,
    "price": 26.98,
    "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 29.3,
+   "cents_max": 29.3,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "edee464f3d",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Baby Dry Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Baby-Dry",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 92,
+   "count_max": 92,
+   "price": 26.99,
+   "original_price": 34.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -942,6 +942,29 @@
    "count_min": 136,
    "count_max": 136,
    "price": 41.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 30.9,
+   "cents_max": 30.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "6096ca6454",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers,econo Pack Size 3 (16-28 Lbs), 168 Count Red",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 168,
+   "count_max": 168,
+   "price": 51.97,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -1090,29 +1113,6 @@
    "pictured": null
   },
   {
-   "id": "a54301d3e0",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Baby Dry Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Baby-Dry",
-   "sizes": [
-    "2"
-   ],
-   "count_min": 112,
-   "count_max": 112,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 31.2,
-   "cents_max": 31.2,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "d95d682385",
    "source": "online",
    "store_id": "walmart",
@@ -1219,6 +1219,52 @@
    "count_max": 84,
    "price": 26.98,
    "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 32.1,
+   "cents_max": 32.1,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "5f062dccfc",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "N"
+   ],
+   "count_min": 84,
+   "count_max": 84,
+   "price": 26.99,
+   "original_price": 35.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 32.1,
+   "cents_max": 32.1,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "7b82841ac0",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 84,
+   "count_max": 84,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -1365,6 +1411,75 @@
    "valid_to": "",
    "cents_min": 34.5,
    "cents_max": 34.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "d7297f61e9",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers, Econo Pack, Size 4 (22-37 Lbs), 150 Count Red",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 150,
+   "count_max": 150,
+   "price": 51.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 34.6,
+   "cents_max": 34.6,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "2bea638fd2",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Baby Dry Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Baby-Dry",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 78,
+   "count_max": 78,
+   "price": 26.99,
+   "original_price": 34.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 34.6,
+   "cents_max": 34.6,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "a6bb220e88",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 78,
+   "count_max": 78,
+   "price": 26.99,
+   "original_price": 35.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 34.6,
+   "cents_max": 34.6,
    "flags": [],
    "pictured": null
   },
@@ -1521,6 +1636,29 @@
    "count_max": 76,
    "price": 26.98,
    "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 35.5,
+   "cents_max": 35.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "e6b107e533",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers AMORE Disposable Diapers - New Born - 76's",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "N"
+   ],
+   "count_min": 76,
+   "count_max": 76,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -1717,6 +1855,29 @@
    "pictured": null
   },
   {
+   "id": "8b5356b885",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers AMORE Diapers - Size 2 - 74's",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "2"
+   ],
+   "count_min": 74,
+   "count_max": 74,
+   "price": 26.99,
+   "original_price": 35.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 36.5,
+   "cents_max": 36.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "7db42ead50",
    "source": "online",
    "store_id": "walmart",
@@ -1766,29 +1927,6 @@
    }
   },
   {
-   "id": "68e44ed695",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Swaddlers Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "1"
-   ],
-   "count_min": 96,
-   "count_max": 96,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 37.5,
-   "cents_max": 37.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "423572b98e",
    "source": "online",
    "store_id": "well-ca",
@@ -1803,29 +1941,6 @@
    "count_max": 38,
    "price": 14.44,
    "original_price": 16.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 38.0,
-   "cents_max": 38.0,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "0b0af34ed6",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Baby Dry Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Baby-Dry",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 92,
-   "count_max": 92,
-   "price": 34.99,
-   "original_price": null,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -2042,29 +2157,6 @@
    "pictured": null
   },
   {
-   "id": "78bab8866e",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Pampers Diapers - Cruisers 360° - Size 5, 132 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Ea",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 132,
-   "count_max": 132,
-   "price": 52.94,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 40.1,
-   "cents_max": 40.1,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "57e73f5f5c",
    "source": "online",
    "store_id": "walmart",
@@ -2206,6 +2298,29 @@
    "pictured": null
   },
   {
+   "id": "a313f4b0c5",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Huggies Little Movers Baby Diapers, Giga Pack, Size 4 (22-37 Lbs), 66 Ct Red",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 66,
+   "count_max": 66,
+   "price": 26.98,
+   "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 40.9,
+   "cents_max": 40.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "3417010027",
    "source": "online",
    "store_id": "walmart",
@@ -2243,6 +2358,52 @@
    "count_max": 66,
    "price": 26.98,
    "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 40.9,
+   "cents_max": 40.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "de83aa8be4",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers AMORE Diapers - Size 3 - 66's",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "3"
+   ],
+   "count_min": 66,
+   "count_max": 66,
+   "price": 26.99,
+   "original_price": 35.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 40.9,
+   "cents_max": 40.9,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "9fe4563ebb",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 66,
+   "count_max": 66,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -2367,6 +2528,52 @@
    "pictured": null
   },
   {
+   "id": "5fdfb72fbc",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Baby Dry Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Baby-Dry",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 64,
+   "count_max": 64,
+   "price": 26.99,
+   "original_price": 34.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 42.2,
+   "cents_max": 42.2,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "d97a9fbadd",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 64,
+   "count_max": 64,
+   "price": 26.99,
+   "original_price": 35.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 42.2,
+   "cents_max": 42.2,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "06b0d2fd0b",
    "source": "online",
    "store_id": "well-ca",
@@ -2410,52 +2617,6 @@
    "valid_to": "",
    "cents_min": 42.5,
    "cents_max": 42.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "4cf6bf1f45",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Swaddlers Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "2"
-   ],
-   "count_min": 84,
-   "count_max": 84,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 42.8,
-   "cents_max": 42.8,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "26062993ad",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Swaddlers Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "N"
-   ],
-   "count_min": 84,
-   "count_max": 84,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 42.8,
-   "cents_max": 42.8,
    "flags": [],
    "pictured": null
   },
@@ -2644,29 +2805,6 @@
    "pictured": null
   },
   {
-   "id": "147f9a8f3b",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Disposable Diapers - Size 1 - 82's",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [
-    "1"
-   ],
-   "count_min": 82,
-   "count_max": 82,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 43.9,
-   "cents_max": 43.9,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "6872373a48",
    "source": "online",
    "store_id": "walmart",
@@ -2736,29 +2874,6 @@
    "pictured": null
   },
   {
-   "id": "8c4f2566c4",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Rascals Premium Diapers, Winter Cocomelon Print, Size 5, 18 Count Multicolour",
-   "brand": "Rascals",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": 18,
-   "count_max": 18,
-   "price": 8.0,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 44.4,
-   "cents_max": 44.4,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "dbb2f18858",
    "source": "online",
    "store_id": "walmart",
@@ -2801,29 +2916,6 @@
    "valid_to": "",
    "cents_min": 44.8,
    "cents_max": 44.8,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "10d1697744",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Baby Dry Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Baby-Dry",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 78,
-   "count_max": 78,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 44.9,
-   "cents_max": 44.9,
    "flags": [],
    "pictured": null
   },
@@ -2946,29 +3038,6 @@
    "pictured": null
   },
   {
-   "id": "d53934fab2",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Swaddlers Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "3"
-   ],
-   "count_min": 78,
-   "count_max": 78,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 46.1,
-   "cents_max": 46.1,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "57de59e1bc",
    "source": "online",
    "store_id": "walmart",
@@ -2983,6 +3052,52 @@
    "count_max": 58,
    "price": 26.98,
    "original_price": 32.98,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 46.5,
+   "cents_max": 46.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "5cd50d8c7c",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers AMORE Diapers - Size 4 - 58's",
+   "brand": "Pampers",
+   "line": "Amore",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 58,
+   "count_max": 58,
+   "price": 26.99,
+   "original_price": 35.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 46.5,
+   "cents_max": 46.5,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "7c7af24d89",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Swaddlers Diapers - Boxed",
+   "brand": "Pampers",
+   "line": "Swaddlers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 58,
+   "count_max": 58,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -3011,52 +3126,6 @@
    "valid_to": "",
    "cents_min": 46.8,
    "cents_max": 46.8,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "24f3f75aac",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Disposable Diapers - New Born - 76's",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [
-    "N"
-   ],
-   "count_min": 76,
-   "count_max": 76,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 47.4,
-   "cents_max": 47.4,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "a06be99796",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Aleva Naturals Bamboo Baby Diapers Mega Pack | 3",
-   "brand": "Aleva",
-   "line": null,
-   "sizes": [
-    "3"
-   ],
-   "count_min": 168,
-   "count_max": 168,
-   "price": 80.09,
-   "original_price": 88.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 47.7,
-   "cents_max": 47.7,
    "flags": [],
    "pictured": null
   },
@@ -3225,6 +3294,29 @@
    "pictured": null
   },
   {
+   "id": "dbfb5051af",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Pampers Cruisers 360° Diapers",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 56,
+   "count_max": 56,
+   "price": 26.99,
+   "original_price": 35.99,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 48.2,
+   "cents_max": 48.2,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "3074ca1884",
    "source": "online",
    "store_id": "well-ca",
@@ -3267,29 +3359,6 @@
    "valid_to": "",
    "cents_min": 48.5,
    "cents_max": 48.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "8692f2ed5d",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Diapers - Size 2 - 74's",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [
-    "2"
-   ],
-   "count_min": 74,
-   "count_max": 74,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 48.6,
-   "cents_max": 48.6,
    "flags": [],
    "pictured": null
   },
@@ -3422,29 +3491,6 @@
    "count_min": 84,
    "count_max": 84,
    "price": 41.97,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 50.0,
-   "cents_max": 50.0,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "d4f02ce2b8",
-   "source": "online",
-   "store_id": "walmart",
-   "merchant": "Walmart",
-   "name": "Huggies Little Movers Huggfit 360° Baby Diapers With 360° Waistband, Size 6 (35+ Lbs), 104 Count Red",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 104,
-   "count_max": 104,
-   "price": 51.97,
    "original_price": null,
    "sale_story": "",
    "valid_from": "",
@@ -3635,29 +3681,6 @@
    "valid_to": "",
    "cents_min": 51.5,
    "cents_max": 51.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "f81864fe74",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies Little Snugglers Baby Diapers Jumbo Pack | Newborn",
-   "brand": "Huggies",
-   "line": "Little Snugglers",
-   "sizes": [
-    "N"
-   ],
-   "count_min": 31,
-   "count_max": 31,
-   "price": 15.99,
-   "original_price": 19.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 51.6,
-   "cents_max": 51.6,
    "flags": [],
    "pictured": null
   },
@@ -3964,75 +3987,6 @@
    "pictured": null
   },
   {
-   "id": "4a00e786bb",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Diapers - Size 3 - 66's",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [
-    "3"
-   ],
-   "count_min": 66,
-   "count_max": 66,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 54.5,
-   "cents_max": 54.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "54052796be",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Swaddlers Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 66,
-   "count_max": 66,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 54.5,
-   "cents_max": 54.5,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "2d26071bf6",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Baby Dry Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Baby-Dry",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 64,
-   "count_max": 64,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 54.7,
-   "cents_max": 54.7,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "96c6fb41f0",
    "source": "online",
    "store_id": "well-ca",
@@ -4125,7 +4079,7 @@
    "pictured": null
   },
   {
-   "id": "3d65851936",
+   "id": "ed75f9c54e",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -4133,12 +4087,12 @@
    "brand": "Pampers",
    "line": "Cruisers",
    "sizes": [
-    "4"
+    "6"
    ],
-   "count_min": 64,
-   "count_max": 64,
-   "price": 35.99,
-   "original_price": null,
+   "count_min": 48,
+   "count_max": 48,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -4218,29 +4172,6 @@
     "size": "7",
     "count": 70
    }
-  },
-  {
-   "id": "b4d2d76464",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Pampers Swaddlers Overnight Baby Diapers | 3",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "3"
-   ],
-   "count_min": 66,
-   "count_max": 66,
-   "price": 37.79,
-   "original_price": 41.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 57.3,
-   "cents_max": 57.3,
-   "flags": [],
-   "pictured": null
   },
   {
    "id": "3a16b70dbf",
@@ -4666,52 +4597,6 @@
    }
   },
   {
-   "id": "7cd1c65d17",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Diapers - Size 4 - 58's",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [
-    "4"
-   ],
-   "count_min": 58,
-   "count_max": 58,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 62.1,
-   "cents_max": 62.1,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "a739f5c668",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Swaddlers Diapers - Boxed",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 58,
-   "count_max": 58,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 62.1,
-   "cents_max": 62.1,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "119f194e2d",
    "source": "online",
    "store_id": "walmart",
@@ -4758,20 +4643,20 @@
    "pictured": null
   },
   {
-   "id": "588ea47c49",
+   "id": "99588593fa",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
-   "name": "Pampers Cruisers 360° Diapers",
+   "name": "Pampers AMORE Disposable Diapers - Size 6 - 42's",
    "brand": "Pampers",
-   "line": "Cruisers",
+   "line": "Amore",
    "sizes": [
-    "5"
+    "6"
    ],
-   "count_min": 56,
-   "count_max": 56,
-   "price": 35.99,
-   "original_price": null,
+   "count_min": 42,
+   "count_max": 42,
+   "price": 26.99,
+   "original_price": 35.99,
    "sale_story": "",
    "valid_from": "",
    "valid_to": "",
@@ -4892,29 +4777,6 @@
    "valid_to": "",
    "cents_min": 67.7,
    "cents_max": 67.7,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "a5c7cb7298",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "ATTITUDE Baby leaves Diapers Unscented Size | 5",
-   "brand": "Attitude",
-   "line": null,
-   "sizes": [
-    "5"
-   ],
-   "count_min": 20,
-   "count_max": 20,
-   "price": 13.59,
-   "original_price": 16.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 68.0,
-   "cents_max": 68.0,
    "flags": [],
    "pictured": null
   },
@@ -5172,29 +5034,6 @@
    "pictured": null
   },
   {
-   "id": "33ee3ab6c9",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Pampers Swaddlers Preemie Baby Diapers",
-   "brand": "Pampers",
-   "line": "Swaddlers",
-   "sizes": [
-    "P"
-   ],
-   "count_min": 27,
-   "count_max": 27,
-   "price": 19.79,
-   "original_price": 21.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 73.3,
-   "cents_max": 73.3,
-   "flags": [],
-   "pictured": null
-  },
-  {
    "id": "1407cb4cd0",
    "source": "online",
    "store_id": "walmart",
@@ -5214,75 +5053,6 @@
    "valid_to": "",
    "cents_min": 74.9,
    "cents_max": 74.9,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "6eae911873",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers AMORE Disposable Diapers - Size 5 - 48's",
-   "brand": "Pampers",
-   "line": "Amore",
-   "sizes": [
-    "5"
-   ],
-   "count_min": 48,
-   "count_max": 48,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 75.0,
-   "cents_max": 75.0,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "f129b0bd5f",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Pampers Cruisers 360° Diapers",
-   "brand": "Pampers",
-   "line": "Cruisers",
-   "sizes": [
-    "6"
-   ],
-   "count_min": 48,
-   "count_max": 48,
-   "price": 35.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 75.0,
-   "cents_max": 75.0,
-   "flags": [],
-   "pictured": null
-  },
-  {
-   "id": "f7aa564f5a",
-   "source": "online",
-   "store_id": "well-ca",
-   "merchant": "Well.ca",
-   "name": "Huggies OverNites Baby Diapers | 4",
-   "brand": "Huggies",
-   "line": null,
-   "sizes": [
-    "4"
-   ],
-   "count_min": 21,
-   "count_max": 21,
-   "price": 15.99,
-   "original_price": 19.99,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": 76.1,
-   "cents_max": 76.1,
    "flags": [],
    "pictured": null
   },
@@ -5540,6 +5310,29 @@
    "pictured": null
   },
   {
+   "id": "db71e8fb42",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 4, 21 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "4"
+   ],
+   "count_min": 21,
+   "count_max": 21,
+   "price": 17.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 85.6,
+   "cents_max": 85.6,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "f361049f99",
    "source": "online",
    "store_id": "london-drugs",
@@ -5655,6 +5448,29 @@
    "pictured": null
   },
   {
+   "id": "428a8bcc83",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 5, 19 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": 19,
+   "count_max": 19,
+   "price": 17.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 94.6,
+   "cents_max": 94.6,
+   "flags": [],
+   "pictured": null
+  },
+  {
    "id": "319f62f624",
    "source": "online",
    "store_id": "walmart",
@@ -5720,6 +5536,29 @@
    "valid_to": "",
    "cents_min": 97.0,
    "cents_max": 97.0,
+   "flags": [],
+   "pictured": null
+  },
+  {
+   "id": "d9d5fcfdc3",
+   "source": "online",
+   "store_id": "walmart",
+   "merchant": "Walmart",
+   "name": "Pampers Diapers - Cruisers 360° - Size 6, 17 Count, Up To 100% Leakproof Fit, Designed For Active Babies, Pull On Diaper, Ez Off Tabs Designed For Eas",
+   "brand": "Pampers",
+   "line": "Cruisers",
+   "sizes": [
+    "6"
+   ],
+   "count_min": 17,
+   "count_max": 17,
+   "price": 17.97,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": 105.7,
+   "cents_max": 105.7,
    "flags": [],
    "pictured": null
   },
@@ -5935,7 +5774,7 @@
    "pictured": null
   },
   {
-   "id": "58267a9e65",
+   "id": "2b83da301d",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -5943,7 +5782,7 @@
    "brand": "Huggies",
    "line": "Little Snugglers",
    "sizes": [
-    "2"
+    "N"
    ],
    "count_min": null,
    "count_max": null,
@@ -5960,7 +5799,7 @@
    "pictured": null
   },
   {
-   "id": "2b83da301d",
+   "id": "58267a9e65",
    "source": "online",
    "store_id": "london-drugs",
    "merchant": "London Drugs",
@@ -5968,7 +5807,7 @@
    "brand": "Huggies",
    "line": "Little Snugglers",
    "sizes": [
-    "N"
+    "2"
    ],
    "count_min": null,
    "count_max": null,
@@ -6006,10 +5845,7 @@
     "count unclear",
     "size unclear"
    ],
-   "pictured": {
-    "size": "4",
-    "count": 30
-   }
+   "pictured": null
   },
   {
    "id": "599a12f5ec",
@@ -6089,33 +5925,6 @@
     "size unclear"
    ],
    "pictured": null
-  },
-  {
-   "id": "293e26b269",
-   "source": "flyer",
-   "store_id": "jean-coutu",
-   "merchant": "Jean Coutu",
-   "name": "PAMPERS Produits sélectionnés",
-   "brand": "Pampers",
-   "line": null,
-   "sizes": [],
-   "count_min": null,
-   "count_max": null,
-   "price": 24.99,
-   "original_price": 35.99,
-   "sale_story": "RABAIS JUSQU'À 11$",
-   "valid_from": "2026-12-26",
-   "valid_to": "2027-01-01",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear",
-    "size unclear"
-   ],
-   "pictured": {
-    "size": "N",
-    "count": 84
-   }
   },
   {
    "id": "bd40c57daf",
@@ -6316,7 +6125,10 @@
     "count unclear",
     "size unclear"
    ],
-   "pictured": null
+   "pictured": {
+    "size": "4",
+    "count": 108
+   }
   },
   {
    "id": "614a6acd6d",
@@ -6340,10 +6152,7 @@
     "count unclear",
     "size unclear"
    ],
-   "pictured": {
-    "size": "3",
-    "count": 132
-   }
+   "pictured": null
   },
   {
    "id": "efebc4e90e",
@@ -6546,6 +6355,31 @@
    "pictured": null
   },
   {
+   "id": "da4b0adcb4",
+   "source": "online",
+   "store_id": "london-drugs",
+   "merchant": "London Drugs",
+   "name": "Huggies Little Movers HuggFit 360° Diapers",
+   "brand": "Huggies",
+   "line": "Little Movers",
+   "sizes": [
+    "5"
+   ],
+   "count_min": null,
+   "count_max": null,
+   "price": 34.99,
+   "original_price": null,
+   "sale_story": "",
+   "valid_from": "",
+   "valid_to": "",
+   "cents_min": null,
+   "cents_max": null,
+   "flags": [
+    "count unclear"
+   ],
+   "pictured": null
+  },
+  {
    "id": "2f0e9d9f60",
    "source": "online",
    "store_id": "london-drugs",
@@ -6580,31 +6414,6 @@
    "line": "Little Movers",
    "sizes": [
     "4"
-   ],
-   "count_min": null,
-   "count_max": null,
-   "price": 34.99,
-   "original_price": null,
-   "sale_story": "",
-   "valid_from": "",
-   "valid_to": "",
-   "cents_min": null,
-   "cents_max": null,
-   "flags": [
-    "count unclear"
-   ],
-   "pictured": null
-  },
-  {
-   "id": "da4b0adcb4",
-   "source": "online",
-   "store_id": "london-drugs",
-   "merchant": "London Drugs",
-   "name": "Huggies Little Movers HuggFit 360° Diapers",
-   "brand": "Huggies",
-   "line": "Little Movers",
-   "sizes": [
-    "5"
    ],
    "count_min": null,
    "count_max": null,
